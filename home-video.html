@@ -174,69 +174,6 @@
 </div></section>
 
 <!-- ============================================================
-     SECTION: schedule (compact)
-     WP: template-parts/section-schedule.php
-     Loop: custom post type "session" (title, from/to time, type, day taxonomy). One .tab-pane per day, one .sc-row per session. The detailed timeline lives on schedule.html.
-     NOTE: content below is the Season 5 agenda (13-14 June 2026) from the official PDF. Replace with the Season 6 agenda when it is confirmed.
-     ============================================================ -->
-<section class="sec bg-alt" id="schedule"><div class="container">
-  <div class="text-center mb-5" data-in>
-    <span class="eyebrow">Agenda</span>
-    <h2 class="h-sec t-metal mt-2 mb-3">Two Days. One Stage for Bharat.</h2>
-    <p class="sub t-soft mx-auto mb-4">Fireside chats, panel discussions, keynotes, live startup pitches and masterclasses at Avadh Utopia, Surat.</p>
-    <span class="sched-note">Season 5 agenda &middot; 13&ndash;14 June 2026 &middot; Registration from 9:30 AM</span>
-  </div>
-  <ul class="nav nav-pills sched-tabs justify-content-center gap-2 mb-4" role="tablist" data-in>
-    <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#day1" type="button" role="tab" aria-selected="true">Day 1 <small>Sat, 13 June 2026</small></button></li>
-    <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#day2" type="button" role="tab" aria-selected="false">Day 2 <small>Sun, 14 June 2026</small></button></li>
-  </ul>
-  <div class="tab-content" data-in>
-    <div class="tab-pane fade show active" id="day1" role="tabpanel">
-      <div class="sc-wrap">
-      <ol class="sc-list list-unstyled mb-0">
-        <li class="sc-row"><span class="sc-time">10:00 &ndash; 10:45</span><span class="sc-title">Opening Ceremony</span><span class="sched-tag">Ceremony</span></li>
-        <li class="sc-row"><span class="sc-time">11:00 &ndash; 11:45</span><span class="sc-title">Ashneer Grover<small>with Prateek Tosniwal</small></span><span class="sched-tag">Fireside Chat</span></li>
-        <li class="sc-row"><span class="sc-time">11:45 &ndash; 12:20</span><span class="sc-title">Old Money, New Playbook</span><span class="sched-tag">Panel</span></li>
-        <li class="sc-row"><span class="sc-time">12:20 &ndash; 12:55</span><span class="sc-title">Marketing that Sticks</span><span class="sched-tag">Panel</span></li>
-        <li class="sc-row"><span class="sc-time">12:55 &ndash; 13:30</span><span class="sc-title">Angad Bedi<small>with Anuj Tosniwal</small></span><span class="sched-tag">Fireside Chat</span></li>
-        <li class="sc-row"><span class="sc-time">13:30 &ndash; 14:00</span><span class="sc-title">Break</span><span class="sched-tag">Break</span></li>
-        <li class="sc-row"><span class="sc-time">14:00 &ndash; 14:35</span><span class="sc-title">Cracking the Global Investor Lens</span><span class="sched-tag">Panel</span></li>
-        <li class="sc-row"><span class="sc-time">14:35 &ndash; 15:15</span><span class="sc-title">Zaheer Iqbal<small>with Ishita Nandwani</small></span><span class="sched-tag">Fireside Chat</span></li>
-        <li class="sc-row"><span class="sc-time">15:15 &ndash; 15:50</span><span class="sc-title">The Algorithm Game</span><span class="sched-tag">Panel</span></li>
-        <li class="sc-row"><span class="sc-time">15:50 &ndash; 16:25</span><span class="sc-title">Show Me the Money</span><span class="sched-tag">Panel</span></li>
-        <li class="sc-row"><span class="sc-time">16:25 &ndash; 17:00</span><span class="sc-title">Arjun Vaidya<small>Co-founder, V3 Ventures</small></span><span class="sched-tag">Keynote</span></li>
-        <li class="sc-row"><span class="sc-time">17:00 &ndash; 17:35</span><span class="sc-title">eChai-Led Panel</span><span class="sched-tag">Panel</span></li>
-        <li class="sc-row"><span class="sc-time">17:35 onwards</span><span class="sc-title">Indian Classical Live</span><span class="sched-tag">Live</span></li>
-      </ol>
-      </div>
-    </div>
-    <div class="tab-pane fade" id="day2" role="tabpanel">
-      <div class="sc-wrap">
-      <ol class="sc-list list-unstyled mb-0">
-        <li class="sc-row"><span class="sc-time">10:00 &ndash; 10:30</span><span class="sc-title">From FDs to Funds</span><span class="sched-tag">Panel</span></li>
-        <li class="sc-row"><span class="sc-time">10:30 &ndash; 11:05</span><span class="sc-title">Micro VC Session</span><span class="sched-tag">Panel</span></li>
-        <li class="sc-row"><span class="sc-time">11:05 &ndash; 11:25</span><span class="sc-title">Get it Right, Get it Early</span><span class="sched-tag">Panel</span></li>
-        <li class="sc-row"><span class="sc-time">11:25 &ndash; 11:35</span><span class="sc-title">Shri M Nagarajan, IAS<small>Municipal Commissioner, Surat</small></span><span class="sched-tag">Keynote</span></li>
-        <li class="sc-row"><span class="sc-time">11:35 &ndash; 11:55</span><span class="sc-title">Dhruv Luthra<small>with Mehul Shah</small></span><span class="sched-tag">Fireside Chat</span></li>
-        <li class="sc-row"><span class="sc-time">11:55 &ndash; 12:35</span><span class="sc-title">Bits, Atoms &amp; Electrons</span><span class="sched-tag">Panel</span></li>
-        <li class="sc-row"><span class="sc-time">12:35 &ndash; 13:30</span><span class="sc-title">Pratik Gandhi<small>with Mehul Shah &amp; Anuj Tosniwal</small></span><span class="sched-tag">Fireside Chat</span></li>
-        <li class="sc-row"><span class="sc-time">13:30 &ndash; 14:00</span><span class="sc-title">Break</span><span class="sched-tag">Break</span></li>
-        <li class="sc-row"><span class="sc-time">14:00 &ndash; 14:30</span><span class="sc-title">Sarthak Ahuja<small>Investment Banker &amp; Author</small></span><span class="sched-tag">Keynote</span></li>
-        <li class="sc-row"><span class="sc-time">14:30 &ndash; 15:10</span><span class="sc-title">Parul Gulati<small>with Sunidhi Poddar &amp; Rachit Poddar</small></span><span class="sched-tag">Fireside Chat</span></li>
-        <li class="sc-row"><span class="sc-time">15:10 &ndash; 15:30</span><span class="sc-title">Yash Gajjar<small>with Anuj Tosniwal</small></span><span class="sched-tag">Fireside Chat</span></li>
-        <li class="sc-row"><span class="sc-time">15:30 &ndash; 16:15</span><span class="sc-title">Building Trust-First Communities in Tier 2 &amp; Tier 3 Cities</span><span class="sched-tag">Panel</span></li>
-      </ol>
-      </div>
-    </div>
-  </div>
-  <div class="d-flex flex-wrap justify-content-center gap-3 mt-5" data-in>
-    <a class="btn btn-grad" href="schedule.html">View full agenda</a>
-    <a class="btn btn-ghost" href="https://www.21by72.com/wp-content/uploads/2024/04/21BY72-Season5-Agenda-Final.pdf" target="_blank" rel="noopener">Download PDF</a>
-  </div>
-  <p class="text-center t-mute fs-sm mt-4 mb-0">The agenda is tentative and subject to change.</p>
-</div></section>
-
-<!-- ============================================================
      SECTION: sponsors (6 cards)
      WP: template-parts/section-sponsors.php
      Loop: custom post type "sponsor" (logo, name, role label, link). Each .col = one loop iteration.

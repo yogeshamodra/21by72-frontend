@@ -20,9 +20,8 @@ blogs.html              blog (featured post, category chips, search, load more)
 contact.html            contact (details + form, topic cards, map)
 season-1.html .. season-6.html  one page per season (speakers, facts; S5 adds exhibitors + investors, S6 is coming soon)
 home-video.html         TEST copy of the home page with a video hero instead of the hex canvas
-dark.html               dark-theme copy of the home page (the old index.html)
 assets/css/style.css    all theme styles, with a table of contents at the top
-assets/css/theme-light.css  light-theme overrides, scoped under .theme-light (loaded by every page except dark.html)
+assets/css/theme-light.css  light-theme overrides, scoped under .theme-light
 assets/img/             21by72-logo.png (header, footer, loader)
 assets/js/
   marquee.js            repeats [data-marquee] content for seamless loops
@@ -73,3 +72,6 @@ Repeated cards in `index.html` (one `.col-*` block, `.testi-slide`, `.logo-box`)
 - Buttons: `btn-grad btn-ghost btn-sm-x`
 - Cards: `box` (pricing/roles), `spk` (speakers), `cspk` (portrait), `testi` (testimonial)
 - Colours live in the `:root` tokens at the top of `style.css`.
+
+## Changing the colours
+All site colours live in one place: the `:root` block at the top of `assets/css/style.css` (`--b` main blue, `--a` lighter blue, `--dark-*` navy for footer/loader, `--tint-*` light page tints). Edit the `--b` / `--a` values there (and their `-rgb` twins) and every page updates.

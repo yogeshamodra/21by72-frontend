@@ -6,6 +6,7 @@
  */
 (function(){
   var cv=document.getElementById('hex');if(!cv)return;
+  var RC=(getComputedStyle(document.documentElement).getPropertyValue('--b-rgb')||'0,82,254').split(',').map(Number); // ripple colour = --b-rgb token (style.css)
   var ctx=cv.getContext('2d'),hero=cv.parentNode,R=36,W,H,dpr,cells=[],mx=-999,my=-999,ripples=[],visible=true,still=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
   function build(){
     dpr=Math.min(window.devicePixelRatio||1,2);W=hero.clientWidth;H=hero.clientHeight;
@@ -26,7 +27,7 @@
         o=Math.max(o,Math.exp(-g*g)*(1-age/3600))
       }
       a+=o*.9;if(a>1)a=1;
-      var rr=Math.round(80+o*175),gg=Math.round(150-o*44),bb=Math.round(255-o*194);
+      var rr=Math.round(80+o*(RC[0]-80)),gg=Math.round(150+o*(RC[1]-150)),bb=Math.round(255+o*(RC[2]-255));
       ctx.strokeStyle='rgba('+rr+','+gg+','+bb+','+a.toFixed(3)+')';ctx.lineWidth=1+o*1.2;hex(x,y);ctx.stroke();
       if(a>.4){ctx.fillStyle='rgba('+rr+','+gg+','+bb+','+((a-.4)*.18).toFixed(3)+')';ctx.fill()}
     }
