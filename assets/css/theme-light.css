@@ -8,7 +8,7 @@
    ========================================================================== */
 
 /* ===== light tokens (page) ===== */
-.theme-light{--bg:var(--tint-1);--bg2:var(--tint-2);--card:#ffffff;--text:#14173a;--mute:#5b6288;--line:1px solid rgba(20,23,58,.1);background:var(--bg);color:var(--text)}
+.theme-light{--bg:var(--tint-1);--bg2:var(--tint-2);--card:#ffffff;--text:#0A0853;--mute:#5b6288;--line:1px solid rgba(20,23,58,.1);background:var(--bg);color:var(--text)}
 
 /* ===== dark zones: loader, footer (hero and navbar are light) ===== */
 .theme-light .loader,
@@ -25,8 +25,8 @@
 /* hero: light, square edge; extra bottom space because the impact bar sits half inside it */
 .theme-light .hero{padding-bottom:120px;background:radial-gradient(ellipse at 50% 30%,var(--tint-hero) 0%,var(--tint-3) 50%,var(--bg) 100%)}
 .theme-light .hero:after{background:radial-gradient(ellipse at center,transparent 45%,rgba(var(--tint-1-rgb),.9) 100%)}
-.theme-light .hero h1 .w i{background:linear-gradient(180deg,#14173a 15%,#5a5f9c 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 10px 30px rgba(var(--b-rgb),.25))}
-.theme-light .hero h1 .w i b{background:var(--grad);-webkit-background-clip:text;background-clip:text}
+.theme-light .hero h1 .w i{background:linear-gradient(180deg,#0A0853 15%,#2B30A0 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 10px 30px rgba(var(--b-rgb),.25))}
+.theme-light .hero h1 .w i b{background:var(--iri);-webkit-background-clip:text;background-clip:text}
 .theme-light .navbar:not(.s) .nav-link:hover{color:var(--text)}
 .theme-light .navbar:not(.s) .navbar-toggler{border-color:rgba(20,23,58,.3)}
 .theme-light .navbar:not(.s) .navbar-toggler-icon{filter:none}

@@ -6,7 +6,7 @@
 <title>21BY72 Season 6 - Startup Summit, Surat</title>
 <!-- WP: wp_head() goes here; enqueue the CSS below from functions.php (see README.md) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
 <link rel="stylesheet" href="assets/css/style.css">
@@ -258,20 +258,36 @@
 
 <!-- ============================================================
      SECTION: booking / pricing
-     WP: template-parts/section-book.php  (4 cards -> WooCommerce products or ACF repeater)
+     WP: template-parts/section-book.php  (2 pass cards -> WooCommerce products or ACF repeater)
      ============================================================ -->
 <section class="sec" id="book"><div class="container">
-  <h2 class="h-sec mb-2" data-in>Book your <span class="t-grad">experience</span></h2><p class="sub mb-5" data-in>Passes, stalls and rooms - all in one cart.</p>
-  <div class="row g-4 cards">
-    <div class="col-md-6 col-lg-3"><div class="box h-100 d-flex flex-column" data-in><h3 class="h4">Exhibition &amp; Panel Pass</h3><div class="price">&#8377;1,299</div>
-      <ul class="ticks list-unstyled t-mute fs-sm my-3 flex-grow-1"><li>Exhibition area</li><li>Speaker sessions</li><li>Workshops</li></ul><a class="btn btn-grad" href="tickets.html">Add to Cart</a></div></div>
-    <div class="col-md-6 col-lg-3"><div class="box h-100 d-flex flex-column" data-in><span class="ribbon bg-grad">POPULAR</span><h3 class="h4">Investor Pass</h3><div class="price">&#8377;2,199</div>
-      <ul class="ticks list-unstyled t-mute fs-sm my-3 flex-grow-1"><li>Everything in Exhibition Pass</li><li>Trailblazers Mine live pitching</li><li>Investor networking</li></ul><a class="btn btn-grad" href="tickets.html">Add to Cart</a></div></div>
-    <div class="col-md-6 col-lg-3"><div class="box h-100 d-flex flex-column" data-in><h3 class="h4">Stalls</h3><div class="price">&#8377;35,000 <small>+ GST, from</small></div>
-      <ul class="ticks list-unstyled t-mute fs-sm my-3 flex-grow-1"><li>Silver, Gold, Platinum tiers</li><li>Lights, chairs, branded table, TV</li><li>Networking lounge access</li></ul><a class="btn btn-grad" href="stalls.html">Apply Now</a></div></div>
-    <div class="col-md-6 col-lg-3"><div class="box h-100 d-flex flex-column" data-in><h3 class="h4">Hotel Rooms</h3><div class="price">&#8377;6,500 <small>/ night, from</small></div>
-      <ul class="ticks list-unstyled t-mute fs-sm my-3 flex-grow-1"><li>Dual &amp; Triple occupancy</li><li>Breakfast included</li><li>Check availability by date</li></ul><a class="btn btn-grad" href="rooms.html">Check Availability</a></div></div>
+  <div class="text-center mb-5" data-in>
+    <span class="eyebrow">Tickets</span>
+    <h2 class="h-sec t-metal mt-2 mb-3">Book your <span class="t-grad">experience</span></h2>
+    <p class="sub t-soft mx-auto mb-0">Choose your pass for two days of talks, pitches and networking at Avadh Utopia, Surat.</p>
   </div>
+  <div class="row g-4 justify-content-center cards">
+    <div class="col-md-6 col-lg-5">
+      <div class="box pass-card h-100 d-flex flex-column" data-in>
+        <h3 class="h4 mb-1">Exhibition &amp; Panel Pass</h3>
+        <p class="t-mute fs-sm mb-3">Explore the startup showcase and hear the speakers.</p>
+        <div class="price">&#8377;1,299<small> / person</small></div>
+        <ul class="ticks list-unstyled fs-sm my-4 flex-grow-1"><li>Exhibition area</li><li>Speaker sessions</li><li>Workshops</li></ul>
+        <a class="btn btn-ghost w-100" href="tickets.html">Book This Pass</a>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-5">
+      <div class="box pass-card pass-pop h-100 d-flex flex-column" data-in>
+        <span class="pass-badge bg-grad">Most popular</span>
+        <h3 class="h4 mb-1">Investor Pass</h3>
+        <p class="t-mute fs-sm mb-3">Everything you need to meet founders and investors.</p>
+        <div class="price">&#8377;2,199<small> / person</small></div>
+        <ul class="ticks list-unstyled fs-sm my-4 flex-grow-1"><li>Everything in Exhibition Pass</li><li>Trailblazers Mine live pitching</li><li>Investor networking</li></ul>
+        <a class="btn btn-grad w-100" href="tickets.html">Book This Pass</a>
+      </div>
+    </div>
+  </div>
+  <p class="text-center t-mute fs-sm mt-4 mb-0" data-in>Want a stall or a hotel room? <a class="t-grad fw-semibold" href="stalls.html">Exhibit</a> &middot; <a class="t-grad fw-semibold" href="rooms.html">Stay</a></p>
 </div></section>
 
 <!-- ============================================================

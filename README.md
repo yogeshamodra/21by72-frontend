@@ -27,7 +27,6 @@ assets/js/
   marquee.js            repeats [data-marquee] content for seamless loops
   countdown.js          [data-countdown] date -> [data-cd] numbers
   hero-hex.js           canvas hexagon background (#hex)
-  exhibitors.js         live search on the exhibitors page
   speakers.js           live search on the speakers page
   gallery.js            season filter + lightbox on the gallery page
   partners.js           live search on the partners page
@@ -45,7 +44,7 @@ Each JS file starts with a header comment listing the markup hooks it needs and 
 1. bootstrap.bundle  2. jquery (WP core)  3. slick-carousel  4. gsap  5. ScrollTrigger  6. lenis
 7. marquee.js  8. countdown.js  9. hero-hex.js  10. sliders.js  11. animations.js
 
-Styles: bootstrap.min.css, slick.min.css, then `assets/css/style.css`. Poppins is loaded from Google Fonts.
+Styles: bootstrap.min.css, slick.min.css, then `assets/css/style.css`. Sora is loaded from Google Fonts.
 
 ## Sections -> WordPress
 

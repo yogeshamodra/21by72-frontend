@@ -6,7 +6,7 @@
 <title>Exhibit at 21BY72 - Stalls and Exhibitors</title>
 <!-- WP: wp_head() goes here; enqueue the CSS below from functions.php (see README.md) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
 <link rel="stylesheet" href="assets/css/style.css">
@@ -77,26 +77,12 @@
 </div></section>
 
 <!-- ============================================================
-     SECTION: exhibitor logo strip
-     WP: template-parts/ticker.php  (marquee of exhibitor logos; marquee.js repeats the row - output ONE copy)
-     ============================================================ -->
-<div class="ex-mq mq mq-fade" data-in><div class="t" data-marquee="3"><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/sangini-logo.png" alt="Sangini"></span><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/monkis-logo.png" alt="Monkis"></span><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/artha.png" alt="Artha"></span><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/05/coloraura-logo.png" alt="ColorAura"></span><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/domywork.png" alt="DoMyWork"></span><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/OneWill.png" alt="OneWill"></span><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/arham-share.png" alt="Arham Share"></span><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/Proxpert.png" alt="Proxpert"></span><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/05/decent-logo.png" alt="Decent Technologies"></span><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/05/bizaay.png" alt="Bizaay"></span><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/SaadhoScale-200.png" alt="SaadhoScale"></span><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/3eco.png" alt="3eco"></span><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/05/tredo-logo.png" alt="Tredo"></span><span class="ex-mq-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/My-Value-Trip.png" alt="My Value Trip"></span></div></div>
-
-<!-- ============================================================
-     SECTION: exhibitors showcase (search + tabs)
+     SECTION: exhibitors showcase
      WP: template-parts/section-exhibitors.php
      Loop: custom post type "exhibitor" (logo, name, link) with a "season" term and a "tier" term (platinum / gold / silver). One .tab-pane per season, one .ex-group per tier, each .ex-tile = one loop iteration. exhibitors.js filters by search.
      NOTE: Season 5 is the live "Season 5 Exhibitors" page (76, grouped by tier). The Season 3 list is the 2024 exhibitor logos on the live site - no tiers shown. Seasons 1, 2 and 4 have no exhibitor list yet.
      ============================================================ -->
 <section class="sec" id="exhibitors"><div class="container">
-  <div class="text-center mb-5" data-in><span class="eyebrow">Our exhibitors</span><h2 class="h-sec t-metal mt-2 mb-3">Startups that showed up</h2><p class="sub t-soft mx-auto mb-0">Browse the brands that exhibited at 21BY72, season by season.</p></div>
-  <div class="ex-bar" data-in>
-    <ul class="nav nav-pills sched-tabs gap-2" role="tablist">
-      <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#ex-s5" type="button" role="tab">Season 5 <small>76 exhibitors</small></button></li>
-      <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#ex-s3" type="button" role="tab">Season 3 <small>70 exhibitors</small></button></li>
-    </ul>
-    <label class="ex-search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><input id="ex-q" type="search" placeholder="Search exhibitors" aria-label="Search exhibitors"></label>
-  </div>
   <div class="tab-content" data-in>
     <div class="tab-pane fade show active" id="ex-s5" role="tabpanel">
         <div class="ex-group">
@@ -191,84 +177,7 @@
           </div>
         </div>
     </div>
-    <div class="tab-pane fade" id="ex-s3" role="tabpanel">
-        <div class="ex-group">
-          <div class="ex-grid ex-grid2">
-          <div class="ex-tile" data-name="counselvise"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/counselvise.png" alt="Counselvise"></div><span>Counselvise</span></div>
-          <div class="ex-tile" data-name="procom digital solutions"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Procom-Ex.png" alt="Procom Digital Solutions"></div><span>Procom Digital Solutions</span></div>
-          <div class="ex-tile" data-name="anubha innovations"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Anubha-Ex.png" alt="AnuBha Innovations"></div><span>AnuBha Innovations</span></div>
-          <div class="ex-tile" data-name="technowire data science"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Technowire-Ex.png" alt="Technowire Data Science"></div><span>Technowire Data Science</span></div>
-          <div class="ex-tile" data-name="trulot"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Truelot-Ex.png" alt="Trulot"></div><span>Trulot</span></div>
-          <div class="ex-tile" data-name="citynect"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/citynect-Ex.png" alt="citynect"></div><span>citynect</span></div>
-          <div class="ex-tile" data-name="neerain"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Neerain-Ex.png" alt="Neerain"></div><span>Neerain</span></div>
-          <div class="ex-tile" data-name="forensic cybertech"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/FORENSIC-CYBERTECH-EX.png" alt="Forensic Cybertech"></div><span>Forensic Cybertech</span></div>
-          <div class="ex-tile" data-name="ayodhya ramaland"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Ayodhya-Rama-Land-Ex.png" alt="Ayodhya Ramaland"></div><span>Ayodhya Ramaland</span></div>
-          <div class="ex-tile" data-name="monkey ads"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/monkey-ads.png" alt="Monkey Ads"></div><span>Monkey Ads</span></div>
-          <div class="ex-tile" data-name="tech cloud erp"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Teachcloud-1.png" alt="Tech Cloud ERP"></div><span>Tech Cloud ERP</span></div>
-          <div class="ex-tile" data-name="grid club"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/gridclubex.png" alt="Grid Club"></div><span>Grid Club</span></div>
-          <div class="ex-tile" data-name="flyzy"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Flyzy-Travel.png" alt="Flyzy"></div><span>Flyzy</span></div>
-          <div class="ex-tile" data-name="atominc"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Atomincex.png" alt="Atominc"></div><span>Atominc</span></div>
-          <div class="ex-tile" data-name="pavitrak"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/PavitrakEx.png" alt="Pavitrak"></div><span>Pavitrak</span></div>
-          <div class="ex-tile" data-name="jordensky"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/JordenEx.png" alt="Jordensky"></div><span>Jordensky</span></div>
-          <div class="ex-tile" data-name="sandcup design"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/Sandcup.png" alt="SandCup Design"></div><span>SandCup Design</span></div>
-          <div class="ex-tile" data-name="hummsa biotech"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Hummsa-Biotech-Ex.png" alt="Hummsa Biotech"></div><span>Hummsa Biotech</span></div>
-          <div class="ex-tile" data-name="byrn natural products"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/BYRN-EX.png" alt="Byrn Natural Products"></div><span>Byrn Natural Products</span></div>
-          <div class="ex-tile" data-name="jojo app"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Jojo-Ex.png" alt="JOJO App"></div><span>JOJO App</span></div>
-          <div class="ex-tile" data-name="360 eye"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/360EYE.png" alt="360 EYE"></div><span>360 EYE</span></div>
-          <div class="ex-tile" data-name="newsreach"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/NewsReach-Ex.png" alt="NewsReach"></div><span>NewsReach</span></div>
-          <div class="ex-tile" data-name="krypsm advisors"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Krypsm-Advisors-EX.png" alt="Krypsm Advisors"></div><span>Krypsm Advisors</span></div>
-          <div class="ex-tile" data-name="avimee herbal"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Avimee-Herbal-EX.png" alt="Avimee Herbal"></div><span>Avimee Herbal</span></div>
-          <div class="ex-tile" data-name="printbrriix"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/Printbriix.png" alt="PrintBrriix"></div><span>PrintBrriix</span></div>
-          <div class="ex-tile" data-name="grip invest"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Grip-Invest-Ex.png" alt="Grip Invest"></div><span>Grip Invest</span></div>
-          <div class="ex-tile" data-name="laundry house"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/Laundry.png" alt="Laundry House"></div><span>Laundry House</span></div>
-          <div class="ex-tile" data-name="curlin professional"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/Curlins.png" alt="Curlin Professional"></div><span>Curlin Professional</span></div>
-          <div class="ex-tile" data-name="wadhwani foundation"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/wadhwani-foundation.png" alt="Wadhwani Foundation"></div><span>Wadhwani Foundation</span></div>
-          <div class="ex-tile" data-name="kiarx"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Kiarxex-1.png" alt="KiarX"></div><span>KiarX</span></div>
-          <div class="ex-tile" data-name="zebralearn"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/Zebra.png" alt="ZebraLearn"></div><span>ZebraLearn</span></div>
-          <div class="ex-tile" data-name="twyn"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/TWYN-EX.png" alt="TWYN"></div><span>TWYN</span></div>
-          <div class="ex-tile" data-name="mirrikh infratech"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/mirrikh-Ex.png" alt="Mirrikh Infratech"></div><span>Mirrikh Infratech</span></div>
-          <div class="ex-tile" data-name="little indian spice"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Little-Indian-eX.png" alt="Little Indian Spice"></div><span>Little Indian Spice</span></div>
-          <div class="ex-tile" data-name="servall automotive"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Servall-Automotive-Pvt-Ltd-eX.png" alt="Servall Automotive"></div><span>Servall Automotive</span></div>
-          <div class="ex-tile" data-name="aics logistics"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/aics.png" alt="AICS Logistics"></div><span>AICS Logistics</span></div>
-          <div class="ex-tile" data-name="actipass"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Actipass.png" alt="ActiPass"></div><span>ActiPass</span></div>
-          <div class="ex-tile" data-name="webledger"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/WebLedger-Ex.png" alt="WebLedger"></div><span>WebLedger</span></div>
-          <div class="ex-tile" data-name="inside fpv"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Inside-FPV-EX.png" alt="Inside FPV"></div><span>Inside FPV</span></div>
-          <div class="ex-tile" data-name="surat jugaad"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Surat.png" alt="Surat Jugaad"></div><span>Surat Jugaad</span></div>
-          <div class="ex-tile" data-name="rakez"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/RAKEZEX.png" alt="RAKEZ"></div><span>RAKEZ</span></div>
-          <div class="ex-tile" data-name="esah organic tea"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/ESAHex.png" alt="ESAH Organic Tea"></div><span>ESAH Organic Tea</span></div>
-          <div class="ex-tile" data-name="snbotics research"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Snbotics.png" alt="SNBotics Research"></div><span>SNBotics Research</span></div>
-          <div class="ex-tile" data-name="joyspoon"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/JoySpoon.png" alt="Joyspoon"></div><span>Joyspoon</span></div>
-          <div class="ex-tile" data-name="cur8"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/cur8.png" alt="CUR8"></div><span>CUR8</span></div>
-          <div class="ex-tile" data-name="impactful pitch"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/impactful-pitch.png" alt="Impactful Pitch"></div><span>Impactful Pitch</span></div>
-          <div class="ex-tile" data-name="hisabkitab"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Hisaab-Kitab.png" alt="hisabkitab"></div><span>hisabkitab</span></div>
-          <div class="ex-tile" data-name="regrip india"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/regrip.png" alt="Regrip India"></div><span>Regrip India</span></div>
-          <div class="ex-tile" data-name="solnce energy"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Solnce.png" alt="Solnce Energy"></div><span>Solnce Energy</span></div>
-          <div class="ex-tile" data-name="11za"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Whatsapp-Marketing-11za.png" alt="11za"></div><span>11za</span></div>
-          <div class="ex-tile" data-name="the elefant"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/The-Elefant.png" alt="the EleFant"></div><span>the EleFant</span></div>
-          <div class="ex-tile" data-name="indulge global"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/Indulge.png" alt="Indulge Global"></div><span>Indulge Global</span></div>
-          <div class="ex-tile" data-name="deciml"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/decim.png" alt="Deciml"></div><span>Deciml</span></div>
-          <div class="ex-tile" data-name="taponn"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Taponn.png" alt="TapOnn"></div><span>TapOnn</span></div>
-          <div class="ex-tile" data-name="casx"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Casx.png" alt="CasX"></div><span>CasX</span></div>
-          <div class="ex-tile" data-name="my value trip"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/My-Value-Trip.png" alt="My Value Trip"></div><span>My Value Trip</span></div>
-          <div class="ex-tile" data-name="upscale"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/UpscaleEx.png" alt="Upscale"></div><span>Upscale</span></div>
-          <div class="ex-tile" data-name="builditindia.com"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/build-it-india.png" alt="BUILDITINDIA.COM"></div><span>BUILDITINDIA.COM</span></div>
-          <div class="ex-tile" data-name="sqoos"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/sqoos.png" alt="SQOOS"></div><span>SQOOS</span></div>
-          <div class="ex-tile" data-name="onespace interior"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/Onespace.png" alt="ONESPACE Interior"></div><span>ONESPACE Interior</span></div>
-          <div class="ex-tile" data-name="upliance.ai"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Upliance.png" alt="upliance.ai"></div><span>upliance.ai</span></div>
-          <div class="ex-tile" data-name="ithink logistics"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/i-think-logistics.png" alt="iThink Logistics"></div><span>iThink Logistics</span></div>
-          <div class="ex-tile" data-name="kearo"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/KEARO.png" alt="Kearo"></div><span>Kearo</span></div>
-          <div class="ex-tile" data-name="krispcall"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Krispcall-ex.png" alt="KrispCall"></div><span>KrispCall</span></div>
-          <div class="ex-tile" data-name="siriusjewels"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Sirius-jewels.png" alt="Siriusjewels"></div><span>Siriusjewels</span></div>
-          <div class="ex-tile" data-name="auory"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/auory.png" alt="AUORY"></div><span>AUORY</span></div>
-          <div class="ex-tile" data-name="myco"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/myco.png" alt="MyCo"></div><span>MyCo</span></div>
-          <div class="ex-tile" data-name="srp crane controls"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/SRP-Crane.png" alt="SRP Crane Controls"></div><span>SRP Crane Controls</span></div>
-          <div class="ex-tile" data-name="spreadd"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/Spread.png" alt="Spreadd"></div><span>Spreadd</span></div>
-          <div class="ex-tile" data-name="erocare retails"><div class="ex-logo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Coco-High.png" alt="EROCARE RETAILS"></div><span>EROCARE RETAILS</span></div>
-          </div>
-        </div>
     </div>
-    <p class="text-center t-mute py-5 mb-0" id="ex-none" hidden>No exhibitors match your search.</p>
-  </div>
 </div></section>
 
 <!-- ============================================================
@@ -398,8 +307,6 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.1.13/lenis.min.js"></script>
-<script src="assets/js/marquee.js"></script>
-<script src="assets/js/exhibitors.js"></script>
 <script src="assets/js/animations.js"></script>
 </body>
 </html>
