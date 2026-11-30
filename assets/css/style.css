@@ -711,3 +711,26 @@ img{max-width:100%}
 .guest:hover .guest-info h3{transform:translateY(-3px);color:var(--aqua)}
 .guest:hover .guest-info p{transform:translateY(-2px);color:#fff}
 @media(prefers-reduced-motion:reduce){.guest-photo img,.guest:hover .guest-photo img{transition:none;transform:none}}
+
+/* logo strip on the season pages (restored: season-5 / season-6 still use it) */
+.ex-mq{padding:26px 0 8px}
+.ex-mq-logo{display:flex;align-items:center;justify-content:center;flex:none;width:200px;height:100px;margin-right:24px;padding:14px 20px;border-radius:16px;background:#fff;border:var(--line)}
+.ex-mq-logo img{max-width:100%;max-height:100%;object-fit:contain}
+@media(max-width:575px){.ex-mq-logo{width:150px;height:80px}}
+
+/* investment partner cards: same card as the speaker cards, logo on white instead of a photo */
+.sp-logo .sp-photo{align-items:center;background:#fff}
+.sp-logo .sp-photo img{object-fit:contain;object-position:center;padding:12% 14%}
+.sp-logo:hover .sp-photo img{transform:scale(1.05)}
+.sp-logo .sp-info{border-top:1px solid rgba(var(--b-rgb),.08)}
+
+/* about page: organiser photo, Arigato logo cell, attributed quote */
+.ab-photo{border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(20,23,58,.18)}
+.ab-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.ab-logo-cell{display:flex;align-items:center;justify-content:center}
+.ab-logo{display:flex;align-items:center;justify-content:center;width:100%;max-width:260px;aspect-ratio:3/2;padding:24px;border-radius:22px;background:#fff;box-shadow:0 14px 34px rgba(0,0,0,.18)}
+.ab-logo img{max-width:100%;max-height:100%;object-fit:contain}
+.ab-quote{margin:0;padding-left:16px;border-left:3px solid var(--b)}
+.ab-quote p{font-size:1.15rem;font-weight:600;color:var(--text)}
+.ab-quote cite{font-size:.85rem;font-style:normal;color:var(--mute)}
+@media(max-width:991px){.ab-half-2{border-left:0;border-top:var(--line)}.ab-half{padding:32px}}

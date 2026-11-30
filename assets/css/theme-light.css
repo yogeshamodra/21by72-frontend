@@ -111,10 +111,17 @@
 .theme-light .note a{color:#fff}
 
 /* ===== about page ===== */
-.theme-light .ab-hero{background:radial-gradient(ellipse at 50% 30%,var(--tint-hero) 0%,var(--tint-3) 50%,var(--bg) 100%)}
-.theme-light .ab-hero:before{background:linear-gradient(180deg,rgba(var(--tint-1-rgb),.9),rgba(var(--tint-1-rgb),.8) 50%,var(--bg))}
-.theme-light .ab-bg img{opacity:.55}
-.theme-light .ab-h1{color:var(--text)}
+.theme-light .ab-hero{background:var(--dark-1)}
+.theme-light .ab-hero:before{background:rgba(var(--dark-1-rgb),.6)}
+.theme-light .ab-h1,.theme-light .ab-hero .eyebrow{color:#fff}
+.theme-light .ab-hero .t-soft{color:#dfe3f7}
+.theme-light .ab-hero .t-grad{background:linear-gradient(90deg,#fff,var(--aqua));-webkit-background-clip:text;background-clip:text;color:transparent}
+.theme-light .ab-hero .eyebrow{--b:var(--aqua);--a:var(--aqua)}
+.theme-light .ab-hero .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.theme-light .ab-hero .btn-ghost:hover{background:#fff;color:#111;border-color:#fff}
+/* dark-banner pages: header is the same white glass bar as the home page header after scrolling */
+.theme-light.ab-page .navbar:not(.s){background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 6px 24px rgba(20,23,58,.08);padding:10px 0}
+@media(max-width:1199px){.theme-light.ab-page .navbar:not(.s) .navbar-collapse{background:rgba(255,255,255,.98);box-shadow:0 10px 30px rgba(20,23,58,.12)}}
 .theme-light .ab-stats,.theme-light .ab-stat{border-color:rgba(20,23,58,.12)}
 .theme-light .ab-step{border-bottom-color:rgba(20,23,58,.12)}
 .theme-light .ab-panel{background:linear-gradient(135deg,rgba(var(--a-rgb),.08),rgba(var(--b-rgb),.14));border-color:rgba(20,23,58,.1);box-shadow:0 18px 44px rgba(20,23,58,.09)}
@@ -192,3 +199,9 @@
 .theme-light .foot-bottom a{color:#fff;transition:color .3s}
 .theme-light .foot-bottom a:hover{color:var(--aqua)}
 .theme-light .foot-contact a[href^="tel"]{white-space:nowrap}
+
+/* footer credit logos (11za, Riofos): colour logos sit on small white chips */
+.theme-light .foot-credit{display:inline-flex;align-items:center;gap:10px}
+.theme-light .foot-credit a{display:inline-flex;align-items:center;padding:6px 12px;border-radius:10px;background:#fff;transition:transform .3s,box-shadow .3s}
+.theme-light .foot-credit a:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.theme-light .foot-credit img{display:block;height:22px;width:auto}
