@@ -665,3 +665,15 @@ img{max-width:100%}
 .pass-card .ticks li:before{top:8px;color:var(--b)}
 .pass-pop{border:2px solid var(--a);box-shadow:0 24px 60px rgba(var(--b-rgb),.25)}
 .pass-badge{position:absolute;top:0;right:28px;padding:6px 16px;border-radius:0 0 12px 12px;color:#fff;font-size:.7rem;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+
+/* ===== Role cards (home: Choose your role) ===== */
+.role-card{position:relative;display:flex;flex-direction:column;padding:34px 30px;border:var(--line);border-radius:24px;background:var(--card);overflow:hidden;color:inherit;transition:transform .35s,box-shadow .35s,border-color .35s}
+.role-card:hover{transform:translateY(-8px);border-color:rgba(var(--a-rgb),.6);box-shadow:0 24px 50px rgba(var(--b-rgb),.22);color:inherit}
+.role-card:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--iri)}
+.role-num{position:absolute;top:22px;right:26px;font-size:2.4rem;font-weight:800;line-height:1;color:rgba(var(--b-rgb),.12)}
+.role-ico{display:flex;align-items:center;justify-content:center;width:60px;height:60px;margin-bottom:22px;border-radius:18px;background:var(--grad);color:#fff;box-shadow:0 10px 24px rgba(var(--b-rgb),.35)}
+.role-card .ticks{flex-grow:1}
+.role-card .ticks li:before{color:var(--b)}
+.role-cta{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--b)}
+.role-card:hover .role-cta span{transform:translateX(4px)}
+.role-cta span{transition:transform .3s}

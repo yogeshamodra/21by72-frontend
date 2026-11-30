@@ -107,6 +107,51 @@
 </div></section>
 
 <!-- ============================================================
+     SECTION: choose your role in the startup revolution (3 cards)
+     WP: template-parts/home/roles.php  (ACF repeater: icon, title, text, bullet list, link, button label)
+     Source: the same section on the live 21by72.com home page.
+     ============================================================ -->
+<section class="sec" id="roles"><div class="container">
+  <div class="text-center mb-5" data-in>
+    <span class="eyebrow">Join the movement</span>
+    <h2 class="h-sec t-metal mt-2 mb-3">Choose Your Role in the <span class="t-grad">Startup Revolution</span></h2>
+    <p class="sub t-soft mx-auto mb-0">Whether you build, back or discover startups, there is a place for you at 21BY72 Season 6.</p>
+  </div>
+  <div class="row g-4 cards">
+    <div class="col-md-6 col-lg-4">
+      <a class="role-card h-100" href="stalls.html" data-in>
+        <span class="role-num">01</span>
+        <span class="role-ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span>
+        <h3 class="h4">Exhibition</h3>
+        <p class="t-mute mb-3">Showcase your startup to 25,000+ visitors, investors and customers from across Bharat.</p>
+        <ul class="ticks list-unstyled fs-sm mb-4"><li>Branded stall in Silver, Gold or Platinum tier</li><li>Face time with investors and buyers</li><li>Networking lounge access</li></ul>
+        <span class="role-cta">Exhibit Your Startup <span aria-hidden="true">&rarr;</span></span>
+      </a>
+    </div>
+    <div class="col-md-6 col-lg-4">
+      <a class="role-card h-100" href="pitching.html" data-in>
+        <span class="role-num">02</span>
+        <span class="role-ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22 22 0 0 1-4 2z"/></svg></span>
+        <h3 class="h4">Trailblazers Mine</h3>
+        <p class="t-mute mb-3">Our flagship pitching event: pitch live to investors from India and abroad.</p>
+        <ul class="ticks list-unstyled fs-sm mb-4"><li>Live startup pitches on the main stage</li><li>VCs and angel investors in the room</li><li>Keynotes, panels and networking</li></ul>
+        <span class="role-cta">Apply to Pitch <span aria-hidden="true">&rarr;</span></span>
+      </a>
+    </div>
+    <div class="col-md-6 col-lg-4">
+      <a class="role-card h-100" href="tickets.html" data-in>
+        <span class="role-num">03</span>
+        <span class="role-ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1.5a1.5 1.5 0 0 0 0 3V15a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1.5a1.5 1.5 0 0 0 0-3z"/><path d="M14 7v10" stroke-dasharray="2 2"/></svg></span>
+        <h3 class="h4">Passes</h3>
+        <p class="t-mute mb-3">Attend two days of keynotes, fireside chats, workshops and investor networking.</p>
+        <ul class="ticks list-unstyled fs-sm mb-4"><li>Exhibition and panel access</li><li>Investor Pass with live pitching</li><li>Speed dating with founders</li></ul>
+        <span class="role-cta">Grab Your Pass <span aria-hidden="true">&rarr;</span></span>
+      </a>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============================================================
      SECTION: about / flagship gathering (text left, video right)
      WP: template-parts/section-about.php
      Fields (ACF): heading, text, button label + link, YouTube video id.
@@ -136,7 +181,7 @@
 <section class="sec" id="journey"><div class="container">
   <div class="text-center mb-5" data-in>
     <span class="eyebrow">Our Story</span>
-    <h2 class="h-sec t-metal mt-2 mb-3">4 Years of <span class="t-grad">21BY72</span></h2>
+    <h2 class="h-sec t-metal mt-2 mb-3">5 Years of <span class="t-grad">21BY72</span></h2>
     <p class="sub t-soft mx-auto mb-0">From a first gathering in Surat to Bharat's leading startup summit - moments from the journey.</p>
   </div>
   <div class="story" id="story-grid">
@@ -168,134 +213,11 @@
 </div></section>
 
 <!-- ============================================================
-     SECTION: sponsors (6 cards)
-     WP: template-parts/section-sponsors.php
-     Loop: custom post type "sponsor" (logo, name, role label, link). Each .col = one loop iteration.
-     ============================================================ -->
-<section class="sec" id="sponsors"><div class="container">
-  <div class="text-center mb-5" data-in><span class="eyebrow">Our Backers</span><h2 class="h-sec t-metal mt-2 mb-3">Our Sponsors</h2><p class="sub t-soft mx-auto mb-0">The organisations that power and support 21BY72.</p></div>
-  <div class="row g-4 justify-content-center cards">
-    <div class="col-6 col-md-4 col-xl-2">
-      <div class="box sponsor-card h-100 text-center" data-in>
-        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/arham-share.png" alt="Arham Share"></div>
-        <h3 class="h6 mt-4 mb-2">Arham Share</h3>
-        <span class="sponsor-tier bg-grad">Supported By</span>
-      </div>
-    </div>
-    <div class="col-6 col-md-4 col-xl-2">
-      <div class="box sponsor-card h-100 text-center" data-in>
-        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/Sangini_Group.png" alt="Sangini Group"></div>
-        <h3 class="h6 mt-4 mb-2">Sangini Group</h3>
-        <span class="sponsor-tier bg-grad">Co-powered By</span>
-      </div>
-    </div>
-    <div class="col-6 col-md-4 col-xl-2">
-      <div class="box sponsor-card h-100 text-center" data-in>
-        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/monkis-logo.png" alt="Monkis"></div>
-        <h3 class="h6 mt-4 mb-2">Monkis</h3>
-        <span class="sponsor-tier bg-grad">Associate Sponsor</span>
-      </div>
-    </div>
-    <div class="col-6 col-md-4 col-xl-2">
-      <div class="box sponsor-card h-100 text-center" data-in>
-        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/Arigato.png" alt="Arigato Capital"></div>
-        <h3 class="h6 mt-4 mb-2">Arigato Capital</h3>
-        <span class="sponsor-tier bg-grad">Hosted By</span>
-      </div>
-    </div>
-    <div class="col-6 col-md-4 col-xl-2">
-      <div class="box sponsor-card h-100 text-center" data-in>
-        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/3eco.png" alt="3eco"></div>
-        <h3 class="h6 mt-4 mb-2">3eco</h3>
-        <span class="sponsor-tier bg-grad">Supported By</span>
-      </div>
-    </div>
-    <div class="col-6 col-md-4 col-xl-2">
-      <div class="box sponsor-card h-100 text-center" data-in>
-        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/artha.png" alt="Artha"></div>
-        <h3 class="h6 mt-4 mb-2">Artha</h3>
-        <span class="sponsor-tier bg-grad">Supported By</span>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<!-- ============================================================
-     SECTION: supported by (cards)
-     WP: template-parts/section-supported.php
-     Loop: custom post type "sponsor" filtered by tier = supported-by. Each .col = one loop iteration.
-     ============================================================ -->
-<section class="sec bg-alt" id="supported"><div class="container">
-  <div class="text-center mb-5" data-in><span class="eyebrow">With Thanks</span><h2 class="h-sec t-metal mt-2 mb-3">Supported By</h2></div>
-  <div class="row g-4 justify-content-center cards">
-    <div class="col-6 col-md-4 col-xl">
-      <div class="box sponsor-card sponsor-lg h-100 text-center" data-in>
-        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/iNDEXTb.png" alt="iNDEXTb"></div>
-      </div>
-    </div>
-    <div class="col-6 col-md-4 col-xl">
-      <div class="box sponsor-card sponsor-lg h-100 text-center" data-in>
-        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/vibrant_gujarat.png" alt="Vibrant Gujarat"></div>
-      </div>
-    </div>
-    <div class="col-6 col-md-4 col-xl">
-      <div class="box sponsor-card sponsor-lg h-100 text-center" data-in>
-        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/Industries-Commissionerate.png" alt="Industries Commissionerate, Government of Gujarat"></div>
-      </div>
-    </div>
-    <div class="col-6 col-md-4 col-xl">
-      <div class="box sponsor-card sponsor-lg h-100 text-center" data-in>
-        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/ihub.png" alt="i-Hub"></div>
-      </div>
-    </div>
-    <div class="col-6 col-md-4 col-xl">
-      <div class="box sponsor-card sponsor-lg h-100 text-center" data-in>
-        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/mehta-wealth.png" alt="Mehta Wealth"></div>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<!-- ============================================================
-     SECTION: booking / pricing
-     WP: template-parts/section-book.php  (2 pass cards -> WooCommerce products or ACF repeater)
-     ============================================================ -->
-<section class="sec" id="book"><div class="container">
-  <div class="text-center mb-5" data-in>
-    <span class="eyebrow">Tickets</span>
-    <h2 class="h-sec t-metal mt-2 mb-3">Book your <span class="t-grad">experience</span></h2>
-    <p class="sub t-soft mx-auto mb-0">Choose your pass for two days of talks, pitches and networking at Avadh Utopia, Surat.</p>
-  </div>
-  <div class="row g-4 justify-content-center cards">
-    <div class="col-md-6 col-lg-5">
-      <div class="box pass-card h-100 d-flex flex-column" data-in>
-        <h3 class="h4 mb-1">Exhibition &amp; Panel Pass</h3>
-        <p class="t-mute fs-sm mb-3">Explore the startup showcase and hear the speakers.</p>
-        <div class="price">&#8377;1,299<small> / person</small></div>
-        <ul class="ticks list-unstyled fs-sm my-4 flex-grow-1"><li>Exhibition area</li><li>Speaker sessions</li><li>Workshops</li></ul>
-        <a class="btn btn-ghost w-100" href="tickets.html">Book This Pass</a>
-      </div>
-    </div>
-    <div class="col-md-6 col-lg-5">
-      <div class="box pass-card pass-pop h-100 d-flex flex-column" data-in>
-        <span class="pass-badge bg-grad">Most popular</span>
-        <h3 class="h4 mb-1">Investor Pass</h3>
-        <p class="t-mute fs-sm mb-3">Everything you need to meet founders and investors.</p>
-        <div class="price">&#8377;2,199<small> / person</small></div>
-        <ul class="ticks list-unstyled fs-sm my-4 flex-grow-1"><li>Everything in Exhibition Pass</li><li>Trailblazers Mine live pitching</li><li>Investor networking</li></ul>
-        <a class="btn btn-grad w-100" href="tickets.html">Book This Pass</a>
-      </div>
-    </div>
-  </div>
-  <p class="text-center t-mute fs-sm mt-4 mb-0" data-in>Want a stall or a hotel room? <a class="t-grad fw-semibold" href="stalls.html">Exhibit</a> &middot; <a class="t-grad fw-semibold" href="rooms.html">Stay</a></p>
-</div></section>
-
-<!-- ============================================================
      SECTION: speakers
      WP: template-parts/section-speakers.php
      Loop: custom post type "speaker" (title, photo, role). Each .pop block below = one loop iteration.
      ============================================================ -->
-<section class="sec" id="speakers"><div class="container">
+<section class="sec bg-alt" id="speakers"><div class="container">
   <div class="text-center mb-5" data-in><span class="eyebrow">Speakers</span><h2 class="h-sec t-metal mt-2 mb-3">Meet the Visionaries</h2><p class="sub t-soft mx-auto mb-0">Founders, investors and creators who shape Bharat's startup story.</p></div>
   <div class="row g-4 text-center justify-content-center" id="rail">
     <div class="col-6 col-md-3 pop">
@@ -340,6 +262,110 @@
     </div>
   </div>
 </div></section>
+<!-- ============================================================
+     SECTION: leaders
+     WP: template-parts/section-leaders.php
+     Loop: custom post type "leader" (or the same "speaker" CPT with group = leader).
+     ============================================================ -->
+<section class="sec"><div class="container">
+  <h2 class="h-sec mb-2" data-in>Blessed by <span class="t-grad">Leaders</span></h2><p class="sub mb-5" data-in>Government and industry leaders who support 21BY72.</p>
+  <div class="row g-4 text-center justify-content-center" id="lead">
+    <div class="col-6 col-md-4 pop">
+      <img loading="lazy" class="avatar d-block mx-auto mb-2" src="https://www.21by72.com/wp-content/uploads/2026/01/shri-bhupendra-patel__1-350x350.png" alt="Shri Bhupendra Patel">
+      <div class="fw-semibold">Shri Bhupendra Patel</div>
+      <div class="t-mute fs-sm">Chief Minister of Gujarat</div>
+    </div>
+    <div class="col-6 col-md-4 pop">
+      <img loading="lazy" class="avatar d-block mx-auto mb-2" src="https://www.21by72.com/wp-content/uploads/2024/06/C.R._Patil.png" alt="Shri C.R Patil">
+      <div class="fw-semibold">Shri C.R Patil</div>
+      <div class="t-mute fs-sm">Union Minister of Jal Shakti</div>
+    </div>
+    <div class="col-6 col-md-4 pop">
+      <img loading="lazy" class="avatar d-block mx-auto mb-2" src="https://www.21by72.com/wp-content/uploads/2024/06/harsh-sanghvi-350x350.png" alt="Shri Harsh Sanghavi">
+      <div class="fw-semibold">Shri Harsh Sanghavi</div>
+      <div class="t-mute fs-sm">Deputy Chief Minister of Gujarat</div>
+    </div>
+    <div class="col-6 col-md-4 pop">
+      <img loading="lazy" class="avatar d-block mx-auto mb-2" src="https://www.21by72.com/wp-content/uploads/2026/01/Shri_Banchhanidhi_Pani-350x350.png" alt="Shri Banchhanidhi Pani">
+      <div class="fw-semibold">Shri Banchhanidhi Pani</div>
+      <div class="t-mute fs-sm">Municipal Commissioner, Ahmedabad</div>
+    </div>
+    <div class="col-6 col-md-4 pop">
+      <img loading="lazy" class="avatar d-block mx-auto mb-2" src="https://www.21by72.com/wp-content/uploads/2026/06/Nagrajan-M-IAS.png" alt="Shri M Nagarajan">
+      <div class="fw-semibold">Shri M Nagarajan</div>
+      <div class="t-mute fs-sm">SMC Commissioner</div>
+    </div>
+  </div>
+</div></section>
+
+
+<!-- ============================================================
+     SECTION: ambassadors
+     WP: template-parts/home/ambassadors.php
+     Loop: speaker CPT with category "ambassadors" (photo, name, role, LinkedIn), or an ACF repeater. Each .col = one loop iteration.
+     NOTE: names, roles and photos come from the live 21by72.com home page.
+     ============================================================ -->
+<section class="sec bg-alt" id="ambassadors"><div class="container">
+  <div class="text-center mb-5" data-in><span class="eyebrow">Ambassadors</span><h2 class="h-sec t-metal mt-2 mb-3">Our Ambassadors</h2><p class="sub t-soft mx-auto mb-0">Leaders who champion 21BY72 and Bharat&#39;s startup ecosystem.</p></div>
+  <div class="row g-4 justify-content-center">
+    <div class="col-sm-6 col-lg-3">
+      <article class="cspk" tabindex="0">
+        <img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/02/SARTHAK-AHUJA-270x360.png" alt="CA Sarthak Ahuja">
+        <div class="cspk-box"><h3>CA Sarthak Ahuja</h3><div class="opacity-75">Co-Director, Niamh Ventures</div></div>
+        <div class="cspk-over"><div><h3>CA Sarthak Ahuja</h3><div class="opacity-75">Co-Director, Niamh Ventures</div></div><p class="mb-0">ISB Gold Medalist and author. Partner at Sandeep Ahuja, Startup &amp; Business Consulting.</p><div><a class="cspk-in d-inline-flex align-items-center justify-content-center" href="https://www.linkedin.com/in/casarthakahuja/" target="_blank" rel="noopener" aria-label="CA Sarthak Ahuja on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div></div>
+      </article>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <article class="cspk" tabindex="0">
+        <img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/02/ARJUN-VAIDYA-270x360.png" alt="Arjun Vaidya">
+        <div class="cspk-box"><h3>Arjun Vaidya</h3><div class="opacity-75">Co-Founder, V3 Ventures</div></div>
+        <div class="cspk-over"><div><h3>Arjun Vaidya</h3><div class="opacity-75">Co-Founder, V3 Ventures</div></div><p class="mb-0">Founder of Dr.Vaidya&#39;s (acquired), Venture Lead at Verlinvest and a Forbes Asia 30 Under 30 honoree.</p><div><a class="cspk-in d-inline-flex align-items-center justify-content-center" href="https://www.linkedin.com/in/arjunvaidya/" target="_blank" rel="noopener" aria-label="Arjun Vaidya on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div></div>
+      </article>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <article class="cspk" tabindex="0">
+        <img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/03/mahaveer-pratap.png" alt="Mahavir Pratap Sharma">
+        <div class="cspk-box"><h3>Mahavir Pratap Sharma</h3><div class="opacity-75">Chairman &amp; Co-Founder, Rajasthan Angel Innovators Network</div></div>
+        <div class="cspk-over"><div><h3>Mahavir Pratap Sharma</h3><div class="opacity-75">Chairman &amp; Co-Founder, Rajasthan Angel Innovators Network</div></div><p class="mb-0">Backing early-stage founders across Rajasthan as an angel investor and network builder.</p><div><a class="cspk-in d-inline-flex align-items-center justify-content-center" href="https://www.linkedin.com/in/mahavir-pratap-sharma-26476915" target="_blank" rel="noopener" aria-label="Mahavir Pratap Sharma on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div></div>
+      </article>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============================================================
+     SECTION: booking / pricing
+     WP: template-parts/section-book.php  (2 pass cards -> WooCommerce products or ACF repeater)
+     ============================================================ -->
+<section class="sec" id="book"><div class="container">
+  <div class="text-center mb-5" data-in>
+    <span class="eyebrow">Tickets</span>
+    <h2 class="h-sec t-metal mt-2 mb-3">Book your <span class="t-grad">experience</span></h2>
+    <p class="sub t-soft mx-auto mb-0">Choose your pass for two days of talks, pitches and networking at Avadh Utopia, Surat.</p>
+  </div>
+  <div class="row g-4 justify-content-center cards">
+    <div class="col-md-6 col-lg-5">
+      <div class="box pass-card h-100 d-flex flex-column" data-in>
+        <h3 class="h4 mb-1">Exhibition &amp; Panel Pass</h3>
+        <p class="t-mute fs-sm mb-3">Explore the startup showcase and hear the speakers.</p>
+        <div class="price">&#8377;1,299<small> / person</small></div>
+        <ul class="ticks list-unstyled fs-sm my-4 flex-grow-1"><li>Exhibition area</li><li>Speaker sessions</li><li>Workshops</li></ul>
+        <a class="btn btn-ghost w-100" href="tickets.html">Book This Pass</a>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-5">
+      <div class="box pass-card pass-pop h-100 d-flex flex-column" data-in>
+        <span class="pass-badge bg-grad">Most popular</span>
+        <h3 class="h4 mb-1">Investor Pass</h3>
+        <p class="t-mute fs-sm mb-3">Everything you need to meet founders and investors.</p>
+        <div class="price">&#8377;2,199<small> / person</small></div>
+        <ul class="ticks list-unstyled fs-sm my-4 flex-grow-1"><li>Everything in Exhibition Pass</li><li>Trailblazers Mine live pitching</li><li>Investor networking</li></ul>
+        <a class="btn btn-grad w-100" href="tickets.html">Book This Pass</a>
+      </div>
+    </div>
+  </div>
+  <p class="text-center t-mute fs-sm mt-4 mb-0" data-in>Want a stall or a hotel room? <a class="t-grad fw-semibold" href="stalls.html">Exhibit</a> &middot; <a class="t-grad fw-semibold" href="rooms.html">Stay</a></p>
+</div></section>
+
 <!-- ============================================================
      SECTION: testimonials (slick slider)
      WP: template-parts/section-testimonials.php
@@ -433,43 +459,6 @@
 </div></section>
 
 <!-- ============================================================
-     SECTION: leaders
-     WP: template-parts/section-leaders.php
-     Loop: custom post type "leader" (or the same "speaker" CPT with group = leader).
-     ============================================================ -->
-<section class="sec bg-alt"><div class="container">
-  <h2 class="h-sec mb-2" data-in>Blessed by <span class="t-grad">Leaders</span></h2><p class="sub mb-5" data-in>Government and industry leaders who support 21BY72.</p>
-  <div class="row g-4 text-center justify-content-center" id="lead">
-    <div class="col-6 col-md-4 pop">
-      <img loading="lazy" class="avatar d-block mx-auto mb-2" src="https://www.21by72.com/wp-content/uploads/2026/01/shri-bhupendra-patel__1-350x350.png" alt="Shri Bhupendra Patel">
-      <div class="fw-semibold">Shri Bhupendra Patel</div>
-      <div class="t-mute fs-sm">Chief Minister of Gujarat</div>
-    </div>
-    <div class="col-6 col-md-4 pop">
-      <img loading="lazy" class="avatar d-block mx-auto mb-2" src="https://www.21by72.com/wp-content/uploads/2024/06/C.R._Patil.png" alt="Shri C.R Patil">
-      <div class="fw-semibold">Shri C.R Patil</div>
-      <div class="t-mute fs-sm">Union Minister of Jal Shakti</div>
-    </div>
-    <div class="col-6 col-md-4 pop">
-      <img loading="lazy" class="avatar d-block mx-auto mb-2" src="https://www.21by72.com/wp-content/uploads/2024/06/harsh-sanghvi-350x350.png" alt="Shri Harsh Sanghavi">
-      <div class="fw-semibold">Shri Harsh Sanghavi</div>
-      <div class="t-mute fs-sm">Deputy Chief Minister of Gujarat</div>
-    </div>
-    <div class="col-6 col-md-4 pop">
-      <img loading="lazy" class="avatar d-block mx-auto mb-2" src="https://www.21by72.com/wp-content/uploads/2026/01/Shri_Banchhanidhi_Pani-350x350.png" alt="Shri Banchhanidhi Pani">
-      <div class="fw-semibold">Shri Banchhanidhi Pani</div>
-      <div class="t-mute fs-sm">Municipal Commissioner, Ahmedabad</div>
-    </div>
-    <div class="col-6 col-md-4 pop">
-      <img loading="lazy" class="avatar d-block mx-auto mb-2" src="https://www.21by72.com/wp-content/uploads/2026/06/Nagrajan-M-IAS.png" alt="Shri M Nagarajan">
-      <div class="fw-semibold">Shri M Nagarajan</div>
-      <div class="t-mute fs-sm">SMC Commissioner</div>
-    </div>
-  </div>
-</div></section>
-
-
-<!-- ============================================================
      SECTION: media and recognition
      WP: template-parts/section-media.php  (CPT "media" or ACF repeater: clipping image, publication, headline, link - each .md-slide = one loop iteration)
      JS: slider.js (scroll-snap slider, arrows, dots, autoplay)
@@ -551,6 +540,95 @@
 </div></section>
 
 <!-- ============================================================
+     SECTION: sponsors (6 cards)
+     WP: template-parts/section-sponsors.php
+     Loop: custom post type "sponsor" (logo, name, role label, link). Each .col = one loop iteration.
+     ============================================================ -->
+<section class="sec bg-alt" id="sponsors"><div class="container">
+  <div class="text-center mb-5" data-in><span class="eyebrow">Our Backers</span><h2 class="h-sec t-metal mt-2 mb-3">Our Sponsors</h2><p class="sub t-soft mx-auto mb-0">The organisations that power and support 21BY72.</p></div>
+  <div class="row g-4 justify-content-center cards">
+    <div class="col-6 col-md-4 col-xl-2">
+      <div class="box sponsor-card h-100 text-center" data-in>
+        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/arham-share.png" alt="Arham Share"></div>
+        <h3 class="h6 mt-4 mb-2">Arham Share</h3>
+        <span class="sponsor-tier bg-grad">Supported By</span>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl-2">
+      <div class="box sponsor-card h-100 text-center" data-in>
+        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/Sangini_Group.png" alt="Sangini Group"></div>
+        <h3 class="h6 mt-4 mb-2">Sangini Group</h3>
+        <span class="sponsor-tier bg-grad">Co-powered By</span>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl-2">
+      <div class="box sponsor-card h-100 text-center" data-in>
+        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/monkis-logo.png" alt="Monkis"></div>
+        <h3 class="h6 mt-4 mb-2">Monkis</h3>
+        <span class="sponsor-tier bg-grad">Associate Sponsor</span>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl-2">
+      <div class="box sponsor-card h-100 text-center" data-in>
+        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/02/Arigato.png" alt="Arigato Capital"></div>
+        <h3 class="h6 mt-4 mb-2">Arigato Capital</h3>
+        <span class="sponsor-tier bg-grad">Hosted By</span>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl-2">
+      <div class="box sponsor-card h-100 text-center" data-in>
+        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/3eco.png" alt="3eco"></div>
+        <h3 class="h6 mt-4 mb-2">3eco</h3>
+        <span class="sponsor-tier bg-grad">Supported By</span>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl-2">
+      <div class="box sponsor-card h-100 text-center" data-in>
+        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2026/06/artha.png" alt="Artha"></div>
+        <h3 class="h6 mt-4 mb-2">Artha</h3>
+        <span class="sponsor-tier bg-grad">Supported By</span>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============================================================
+     SECTION: supported by (cards)
+     WP: template-parts/section-supported.php
+     Loop: custom post type "sponsor" filtered by tier = supported-by. Each .col = one loop iteration.
+     ============================================================ -->
+<section class="sec" id="supported"><div class="container">
+  <div class="text-center mb-5" data-in><span class="eyebrow">With Thanks</span><h2 class="h-sec t-metal mt-2 mb-3">Supported By</h2></div>
+  <div class="row g-4 justify-content-center cards">
+    <div class="col-6 col-md-4 col-xl">
+      <div class="box sponsor-card sponsor-lg h-100 text-center" data-in>
+        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/iNDEXTb.png" alt="iNDEXTb"></div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl">
+      <div class="box sponsor-card sponsor-lg h-100 text-center" data-in>
+        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/vibrant_gujarat.png" alt="Vibrant Gujarat"></div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl">
+      <div class="box sponsor-card sponsor-lg h-100 text-center" data-in>
+        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/Industries-Commissionerate.png" alt="Industries Commissionerate, Government of Gujarat"></div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl">
+      <div class="box sponsor-card sponsor-lg h-100 text-center" data-in>
+        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/ihub.png" alt="i-Hub"></div>
+      </div>
+    </div>
+    <div class="col-6 col-md-4 col-xl">
+      <div class="box sponsor-card sponsor-lg h-100 text-center" data-in>
+        <div class="sponsor-logo d-flex align-items-center justify-content-center"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/mehta-wealth.png" alt="Mehta Wealth"></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============================================================
      SECTION: partners
      WP: template-parts/section-partners.php
      Loop: custom post type "partner" (logo, name, link). Output the loop twice (second row in reverse order). Each .logo-box = one loop iteration. marquee.js repeats each row so the loop is seamless - output ONE copy per row.
@@ -589,7 +667,7 @@
      WP: template-parts/section-team.php
      Loop: custom post type "team" with group = core.
      ============================================================ -->
-<section class="sec" id="team"><div class="container">
+<section class="sec bg-alt" id="team"><div class="container">
   <div class="text-center mb-5" data-in><span class="eyebrow">Our Team</span><h2 class="h-sec t-metal mt-2 mb-0">Core Team</h2></div>
   <div class="row g-4 justify-content-center" id="tm">
     <div class="col-sm-6 col-lg-3">
@@ -628,7 +706,7 @@
      WP: template-parts/section-blog.php
      Loop: WP_Query( post_type=post, posts_per_page=3 ) - featured image, first category, date, reading time, title, excerpt, author, permalink. Each .col-lg-4 = one loop iteration.
      ============================================================ -->
-<section class="sec bg-alt" id="blog"><div class="container">
+<section class="sec" id="blog"><div class="container">
   <div class="d-flex align-items-center justify-content-between gap-3 mb-5" data-in>
     <h2 class="h-sec t-metal mb-0">Latest Blog</h2>
     <a class="btn btn-ghost btn-sm-x" href="https://www.21by72.com/blogs/" target="_blank" rel="noopener">View all</a>

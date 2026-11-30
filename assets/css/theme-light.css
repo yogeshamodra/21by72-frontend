@@ -161,3 +161,13 @@
 .theme-light .foot{background:radial-gradient(ellipse at 50% 0,var(--dark-glow) 0%,var(--dark-2) 50%,var(--dark-1) 100%)}
 .theme-light .foot .t-soft{color:#c9d8ff}
 .theme-light .hero h1 .w i{background:linear-gradient(180deg,var(--dark-2) 15%,var(--b) 100%);-webkit-background-clip:text;background-clip:text}
+
+/* ===== footer polish: contrast on the blue background ===== */
+.theme-light .foot{--mute:#c3d2f5}
+.theme-light .foot .t-grad{background:linear-gradient(90deg,#fff,var(--aqua));-webkit-background-clip:text;background-clip:text;color:transparent}
+.theme-light .foot .btn-grad{background:#fff;color:var(--dark-1);box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.theme-light .foot .btn-grad:hover{background:var(--aqua);color:var(--dark-1)}
+.theme-light .foot-cta{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22)}
+.theme-light .foot-links a:hover{color:#fff}
+.theme-light .foot-bottom{color:#aebfe8}
+.theme-light .foot-mark{background:linear-gradient(180deg,rgba(255,255,255,.3) 0%,rgba(255,255,255,.04) 85%);-webkit-background-clip:text;background-clip:text;color:transparent;animation:none;line-height:.85;padding-bottom:.06em}
