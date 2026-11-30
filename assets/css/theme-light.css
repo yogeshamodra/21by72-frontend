@@ -205,3 +205,11 @@
 .theme-light .foot-credit a{display:inline-flex;align-items:center;padding:6px 12px;border-radius:10px;background:#fff;transition:transform .3s,box-shadow .3s}
 .theme-light .foot-credit a:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.3)}
 .theme-light .foot-credit img{display:block;height:22px;width:auto}
+
+/* ===== responsive header: the open menu panel must be light on every page, and scroll when it is taller than the screen ===== */
+@media(max-width:1199px){
+  .theme-light .navbar .navbar-collapse{background:#fff;box-shadow:0 14px 34px rgba(20,23,58,.16);max-height:calc(100vh - 92px);overflow-y:auto;overscroll-behavior:contain}
+  .theme-light .navbar .nav-link{padding:12px 4px;color:var(--text)}
+  .theme-light .navbar .navbar-nav .dropdown-menu{margin:4px 0 8px}
+  .theme-light .navbar .navbar-collapse>.btn{display:block;width:100%;margin:10px 0 6px;text-align:center}
+}

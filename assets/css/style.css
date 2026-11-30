@@ -734,3 +734,8 @@ img{max-width:100%}
 .ab-quote p{font-size:1.15rem;font-weight:600;color:var(--text)}
 .ab-quote cite{font-size:.85rem;font-style:normal;color:var(--mute)}
 @media(max-width:991px){.ab-half-2{border-left:0;border-top:var(--line)}.ab-half{padding:32px}}
+
+/* creators: social link on the photo */
+.sp-social{position:absolute;top:12px;right:12px;z-index:2;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--b);box-shadow:0 6px 16px rgba(0,0,0,.25);transition:transform .3s,background .3s,color .3s}
+.sp-social:hover{transform:scale(1.1);background:var(--grad);color:#fff}
+

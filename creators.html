@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>21BY72 Creators - Top Content Creators at the Summit</title>
+<!-- WP: wp_head() goes here; enqueue the CSS below from functions.php (see README.md) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/theme-light.css">
+</head>
+<body class="theme-light ab-page">
+<div id="bar" class="bg-grad"></div><div id="glow"></div>
+
+<!-- ============================================================
+     SECTION: header / navigation
+     WP: header.php  (menu items -> wp_nav_menu with a custom walker for the .nav-link classes)
+     ============================================================ -->
+<nav class="navbar navbar-expand-xl fixed-top" id="hd"><div class="container">
+  <a class="logo logo-img d-inline-flex align-items-center" href="index.html#top" aria-label="21BY72 home"><img src="assets/img/21by72-logo.png" width="48" height="48" alt="21BY72"></a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="nav">
+    <ul class="navbar-nav mx-auto">
+      <li class="nav-item"><a class="nav-link" href="exhibitors.html">Exhibitors</a></li>
+      <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Speakers &amp; Creators</a>
+        <ul class="dropdown-menu">
+          <li><h6 class="dropdown-header">Speakers</h6></li>
+          <li><a class="dropdown-item sub" href="season-6.html">Season 6 <small>Upcoming</small></a></li>
+          <li><a class="dropdown-item sub" href="season-5.html">Season 5</a></li>
+          <li><a class="dropdown-item sub" href="season-4.html">Season 4</a></li>
+          <li><a class="dropdown-item sub" href="season-3.html">Season 3</a></li>
+          <li><a class="dropdown-item sub" href="season-2.html">Season 2</a></li>
+          <li><a class="dropdown-item sub" href="season-1.html">Season 1</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><a class="dropdown-item" href="creators.html">Creators</a></li>
+        </ul>
+      </li>
+      <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Investment Partners</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item sub" href="investments-season-6.html">Season 6 <small>Upcoming</small></a></li>
+          <li><a class="dropdown-item sub" href="investments-season-5.html">Season 5</a></li>
+          <li><a class="dropdown-item sub" href="investments-season-4.html">Season 4</a></li>
+          <li><a class="dropdown-item sub" href="investments-season-3.html">Season 3</a></li>
+          <li><a class="dropdown-item sub" href="investments-season-2.html">Season 2</a></li>
+          <li><a class="dropdown-item sub" href="investments-season-1.html">Season 1</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a class="nav-link" href="pitching.html">Pitching Event</a></li>
+      <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Cohort</a></li>
+      <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Book</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="tickets.html">Tickets</a></li>
+          <li><a class="dropdown-item" href="stalls.html">Stalls</a></li>
+          <li><a class="dropdown-item" href="rooms.html">Rooms</a></li>
+        </ul>
+      </li>
+    </ul>
+    <a class="btn btn-grad btn-sm-x" href="tickets.html">Grab Your Pass</a>
+  </div>
+</div></nav>
+
+<!-- ============================================================
+     SECTION: season 5 hero (image + dark overlay)
+     WP: single-season.php  (season taxonomy term page; hero image -> ACF image field on the term)
+     ============================================================ -->
+<section class="ab-hero ss-hero d-flex align-items-center" id="top-creators" style="min-height:420px;padding-bottom:100px">
+  <div class="ab-bg" aria-hidden="true"><img src="https://www.21by72.com/wp-content/uploads/2024/12/banner-4.jpeg" alt=""></div>
+  <div class="container position-relative text-center">
+    <span class="eyebrow d-inline-block" data-in>Voices of the ecosystem</span>
+    <h1 class="ab-h1 mt-2 mb-3" data-in>Our <span class="t-grad">Creators</span></h1>
+    <p class="sub t-soft mx-auto mb-4" data-in>43 content creators, educators and founders who tell Bharat&#39;s startup story.</p>
+    <div class="d-flex flex-wrap justify-content-center gap-3" data-in><a class="btn btn-grad" href="#creators">Meet the creators</a></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION: creators grid (same card as the speakers pages)
+     WP: template-parts/section-creators-grid.php  (speaker CPT, category = creators; each .sp-item = one loop iteration; social link = LinkedIn / Instagram field)
+     ============================================================ -->
+<section class="sec" id="creators"><div class="container">
+  <div class="d-flex align-items-end justify-content-between flex-wrap gap-3 mb-4" data-in>
+    <div><h2 class="h-sec t-metal mb-0">Creators</h2></div>
+    <a class="btn btn-ghost btn-sm-x" href="speakers.html">See the speakers</a>
+  </div>
+  <div class="row g-4 cards">
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/Aaina-Chopra-350x350.jpeg" alt="Aaina Chopra"><a class="sp-social" href="http://linkedin.com/in/writeraainachopra" target="_blank" rel="noopener" aria-label="Aaina Chopra on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Aaina Chopra</h3><p>Founder and CEO, The Growth Cradle</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/aleena-gandhi.png" alt="Aleena Gandhi"><a class="sp-social" href="http://linkedin.com/in/aleena-gandhi" target="_blank" rel="noopener" aria-label="Aleena Gandhi on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Aleena Gandhi</h3><p>Founder &amp; CEO, Social Media Dissect</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/Aman-Mathur.jpg" alt="Aman Mathur"><a class="sp-social" href="https://www.instagram.com/easyfinancewithaman/" target="_blank" rel="noopener" aria-label="Aman Mathur on Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></div>
+      <div class="sp-info"><h3>Aman Mathur</h3><p>Finance and Stock Market</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/Ananya-Narang-350x350.jpeg" alt="Ananya Narang"><a class="sp-social" href="http://linkedin.com/in/ananya-narang" target="_blank" rel="noopener" aria-label="Ananya Narang on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Ananya Narang</h3><p>Founder and CEO, Entourage</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2023/05/Anushka-Rathod.png" alt="Anushka Rathod"><a class="sp-social" href="https://www.linkedin.com/in/anushka-rathod/" target="_blank" rel="noopener" aria-label="Anushka Rathod on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Anushka Rathod</h3><p>Digital Content Creator – Business &amp; Finance | Ex-Investment Banker</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/Arya-Kamble-350x350.jpeg" alt="Arya Kamble"></div>
+      <div class="sp-info"><h3>Arya Kamble</h3><p>Leadership &amp; Personality Development Coach</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/avni-rathore-350x350.jpg" alt="Avani Rathore"><a class="sp-social" href="http://linkedin.com/in/avanirathore" target="_blank" rel="noopener" aria-label="Avani Rathore on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Avani Rathore</h3><p>Entrepreneur: Consultant &amp; Marketer</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/04/Ayushman-Pandita.png" alt="Ayushman Pandita"><a class="sp-social" href="https://www.linkedin.com/in/ayushman-pandita/" target="_blank" rel="noopener" aria-label="Ayushman Pandita on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Ayushman Pandita</h3><p>Founder, growthrocket.media</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/meher-kaur.png" alt="CA Meher Kaur"><a class="sp-social" href="https://www.linkedin.com/in/meherkaur111/" target="_blank" rel="noopener" aria-label="CA Meher Kaur on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>CA Meher Kaur</h3><p>Content Creator, Meheronmoney</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/deep-shah-350x350.jpg" alt="Deep Shah"><a class="sp-social" href="https://www.linkedin.com/in/hellodeeep/" target="_blank" rel="noopener" aria-label="Deep Shah on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Deep Shah</h3><p>Founder and CEO, Adex Studios</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/Devanshi-Saraogi.jpg" alt="Devanshi Saraogi"><a class="sp-social" href="http://linkedin.com/in/devanshi-saraogi-82072b1b1" target="_blank" rel="noopener" aria-label="Devanshi Saraogi on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Devanshi Saraogi</h3><p>Founder, D RefleQtion</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/dhairya-gangwani-350x350.jpg" alt="Dhairya Gangwani"><a class="sp-social" href="https://linkedin.com/in/dhairya-gangwani" target="_blank" rel="noopener" aria-label="Dhairya Gangwani on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Dhairya Gangwani</h3><p>Founder, Dhairya Decodes, Career Coach, Public Speaker</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2023/05/Ganesh-Prasad.png" alt="Ganeshprasad Sridharan"><a class="sp-social" href="https://www.linkedin.com/in/ganeshprasad1997/" target="_blank" rel="noopener" aria-label="Ganeshprasad Sridharan on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Ganeshprasad Sridharan</h3><p>COO, Think School</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/Garima-Kakkar.jpg" alt="Garima Kakkar"><a class="sp-social" href="http://linkedin.com/in/garima-dharamkumar-kakkar-b10743215" target="_blank" rel="noopener" aria-label="Garima Kakkar on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Garima Kakkar</h3><p>Public speaker &amp; Event manager, Yashvi Group Surat</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/hardik-bhatia-350x350.jpg" alt="Hardik Bhatia"><a class="sp-social" href="http://linkedin.com/in/thehardikbhatia" target="_blank" rel="noopener" aria-label="Hardik Bhatia on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Hardik Bhatia</h3><p>Director, Invest In Mind</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/jay-desai-350x350.jpg" alt="Jay Desai"><a class="sp-social" href="http://linkedin.com/in/jaydesai139" target="_blank" rel="noopener" aria-label="Jay Desai on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Jay Desai</h3><p>Founder of Insiders Club | Chartered Accountant | Content Creator</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Meghna-Dixit.png" alt="Meghna Dixit"><a class="sp-social" href="https://www.linkedin.com/in/meghnadixit/" target="_blank" rel="noopener" aria-label="Meghna Dixit on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Meghna Dixit</h3><p>Founder, Mevan Consulting FZE</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/mishka-rana-350x350.jpg" alt="Mishka Rana"><a class="sp-social" href="http://linkedin.com/in/mishkarana" target="_blank" rel="noopener" aria-label="Mishka Rana on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Mishka Rana</h3><p>Co-Founder and CEO, Iconify Consulting Group</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/moon-350x350.jpg" alt="Moon"><a class="sp-social" href="http://linkedin.com/in/diamondlady-" target="_blank" rel="noopener" aria-label="Moon on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Moon</h3><p>Founder and CEO, DiamondLady</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/Nilesh-Kataria.jpg" alt="Nilesh Kataria"><a class="sp-social" href="http://linkedin.com/in/nilesh-kataria" target="_blank" rel="noopener" aria-label="Nilesh Kataria on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Nilesh Kataria</h3><p>Business Consultant</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/Niyati-Mavinkurve.png" alt="Niyati Mavinkurve"><a class="sp-social" href="https://www.linkedin.com/in/niyati-mavinkurve-0b2292b9/" target="_blank" rel="noopener" aria-label="Niyati Mavinkurve on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Niyati Mavinkurve</h3><p>Co-founder, Abhi and Niyu, Co-founder, Let&#39;s Make You Rich</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/pooja-soni-350x350.jpg" alt="Pooja Soni"><a class="sp-social" href="http://linkedin.com/in/pooja-soni-0918" target="_blank" rel="noopener" aria-label="Pooja Soni on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Pooja Soni</h3><p>Founder and CEO, Pooja Soni</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/Poorva-Shrivastava-Munoth.jpeg" alt="Poorva Shrivastava Munoth"><a class="sp-social" href="http://linkedin.com/in/poorva-shrivastava-ceo" target="_blank" rel="noopener" aria-label="Poorva Shrivastava Munoth on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Poorva Shrivastava Munoth</h3><p>CEO at iLearnings | Mrs India Galaxy RU 2024</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/03/Radhika-Bajoria.png" alt="Radhika Bajoria"><a class="sp-social" href="https://www.linkedin.com/in/radhika-bajoria-3102ba158/" target="_blank" rel="noopener" aria-label="Radhika Bajoria on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Radhika Bajoria</h3><p>Founder, Radically Yours</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/Raghav-Gupta.png" alt="Raghav Gupta"><a class="sp-social" href="http://linkedin.com/in/raghavgupta01" target="_blank" rel="noopener" aria-label="Raghav Gupta on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Raghav Gupta</h3><p>Founder &amp; CEO | Co-Founder, Futurense | 1% Club</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/04/Rahul-Jain.png" alt="Rahul Jain"><a class="sp-social" href="https://www.linkedin.com/in/market-kya-kehti-hai/" target="_blank" rel="noopener" aria-label="Rahul Jain on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Rahul Jain</h3><p>Founder at Market Kya Kehti Hai</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/riya-anchliya-350x350.jpg" alt="Riya Anchliya"><a class="sp-social" href="http://linkedin.com/in/riya-anchliya" target="_blank" rel="noopener" aria-label="Riya Anchliya on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Riya Anchliya</h3><p>Brand Strategist and Consultant | Blogger</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/Riya-Nanavati.jpg" alt="Riya Nanavati"><a class="sp-social" href="http://linkedin.com/in/riyananavati" target="_blank" rel="noopener" aria-label="Riya Nanavati on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Riya Nanavati</h3><p>Founder, The Brand Cappuccino</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/Sagar-Kathrotiya--350x350.jpeg" alt="Sagar Kathrotiya"><a class="sp-social" href="http://linkedin.com/in/sagar-kathrotiya" target="_blank" rel="noopener" aria-label="Sagar Kathrotiya on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Sagar Kathrotiya</h3><p>Co-Founder of Caterbucks | Director at Doorpe</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/06/Sakshi-Darpan-350x350.jpg" alt="Sakshi Darpan"></div>
+      <div class="sp-info"><h3>Sakshi Darpan</h3><p>Founder, Agency Owner</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/Sakshi-Jain-350x350.jpeg" alt="Sakshi Jain"><a class="sp-social" href="https://www.linkedin.com/in/-jain-sakshi/" target="_blank" rel="noopener" aria-label="Sakshi Jain on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Sakshi Jain</h3><p>Founder &amp; CEO, Sakshi Jain Ventures</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2023/06/Shivangi-Narula.png" alt="Shivangi Narula"><a class="sp-social" href="https://www.linkedin.com/in/shivanginarula/" target="_blank" rel="noopener" aria-label="Shivangi Narula on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Shivangi Narula</h3><p>CEO &amp; Director, Skilldify</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/04/Shivani-Gera.png" alt="Shivani Gera"><a class="sp-social" href="https://www.linkedin.com/in/shivanigera30/" target="_blank" rel="noopener" aria-label="Shivani Gera on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Shivani Gera</h3><p>Finance Consultant | Investment Banking | Ex- Deloitte, PWC, EY, YP, SEBI</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/shivani-verma-350x350.jpg" alt="Shivani Verma"></div>
+      <div class="sp-info"><h3>Shivani Verma</h3><p>Marketing Coach and Personal Branding Agency</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/06/Shivansh-Garg-1.png" alt="Shivansh Garg"><a class="sp-social" href="https://www.linkedin.com/in/imperfectmentor/" target="_blank" rel="noopener" aria-label="Shivansh Garg on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Shivansh Garg</h3><p>Founder, Imprfct</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2024/05/Shreya-Jaiswal.png" alt="Shreya Jaiswal"><a class="sp-social" href="https://linkedin.com/in/theunconventionalca" target="_blank" rel="noopener" aria-label="Shreya Jaiswal on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Shreya Jaiswal</h3><p>Co-Founder, FINTroop</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/Shriya-Torne-350x350.jpeg" alt="Shriya Torne"><a class="sp-social" href="http://linkedin.com/in/shriya-torne-b7930116b" target="_blank" rel="noopener" aria-label="Shriya Torne on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Shriya Torne</h3><p>Founder and Producer, Navaras Entertainment</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/sneha-kejriwal-350x350.jpg" alt="Sneha Kejriwal"><a class="sp-social" href="http://linkedin.com/in/sneha-kejriwal" target="_blank" rel="noopener" aria-label="Sneha Kejriwal on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Sneha Kejriwal</h3><p>Personal finance | Govt schemes</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/surbhi-gandhi.png" alt="Surbhi Gandhi"><a class="sp-social" href="https://www.linkedin.com/in/surbhigandhi99/" target="_blank" rel="noopener" aria-label="Surbhi Gandhi on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Surbhi Gandhi</h3><p>Founder, Pro FIRO | Podcast Host</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/tarun-makhija-350x350.jpg" alt="Tarun Makhija"><a class="sp-social" href="http://linkedin.com/in/tarunmakhija01" target="_blank" rel="noopener" aria-label="Tarun Makhija on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Tarun Makhija</h3><p>Founder and CEO, TarunSpeaks</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2023/04/twinkle-jain.png" alt="Twinkle Jain"><a class="sp-social" href="https://www.linkedin.com/in/catwinklejain/" target="_blank" rel="noopener" aria-label="Twinkle Jain on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Twinkle Jain</h3><p>Chartered Accountant | Finance Educator | Content Consultant</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2023/06/unnati-bagga-350x350.jpg" alt="Unnati Bagga"><a class="sp-social" href="https://www.linkedin.com/in/unnatibagga/" target="_blank" rel="noopener" aria-label="Unnati Bagga on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Unnati Bagga</h3><p>Co-Founder, TheGrowthSquare</p></div>
+    </article></div>
+    <div class="col-6 col-md-4 col-xl-3 sp-item"><article class="sp-card">
+      <div class="sp-photo"><img loading="lazy" src="https://www.21by72.com/wp-content/uploads/2025/05/yogesh-agarwal-350x350.jpg" alt="Yogesh Agarwal"><a class="sp-social" href="http://linkedin.com/in/yourcoachyogesh" target="_blank" rel="noopener" aria-label="Yogesh Agarwal on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a></div>
+      <div class="sp-info"><h3>Yogesh Agarwal</h3><p>Founder and CEO, Revamp Tribe</p></div>
+    </article></div>
+  </div>
+</div></section>
+
+<!-- ============================================================
+     SECTION: call to action
+     WP: template-parts/section-cta.php
+     ============================================================ -->
+<section class="sec bg-alt" id="next"><div class="container">
+  <div class="box about-cta text-center" data-in>
+    <h2 class="h-sec t-metal mb-3">Join us for Season 6</h2>
+    <p class="sub t-soft mx-auto mb-4">10&ndash;11 April 2027 &middot; Avadh Utopia, Surat</p>
+    <div class="d-flex flex-wrap justify-content-center gap-3"><a class="btn btn-grad" href="tickets.html">Grab Your Pass</a><a class="btn btn-ghost" href="stalls.html">Book a stall</a><a class="btn btn-ghost" href="pitching.html">Pitch your startup</a></div>
+  </div>
+</div></section>
+
+<!-- ============================================================
+     SECTION: footer
+     WP: footer.php  (link lists -> wp_nav_menu locations "footer-links" and "footer-policies"; contact + social -> options page)
+     The animated background (.foot-bg) is pure CSS - no script needed.
+     ============================================================ -->
+<footer class="foot position-relative overflow-hidden">
+  <div class="foot-bg" aria-hidden="true"><span class="foot-orb fo1"></span><span class="foot-orb fo2"></span><span class="foot-grid"></span></div>
+  <div class="container position-relative">
+
+    <div class="row g-5 foot-main">
+      <div class="col-lg-3">
+        <a class="logo logo-img d-inline-block mb-3" href="index.html" aria-label="21BY72 home"><img src="assets/img/21by72-logo.png" width="84" height="84" alt="21BY72" loading="lazy"></a>
+        <p class="t-mute mb-4">Bharat&#39;s Leading Startup Summit &mdash; where conversations converge into companies.</p>
+        <div class="d-flex flex-wrap gap-2">
+          <a class="foot-social d-inline-flex align-items-center justify-content-center" href="https://www.facebook.com/21by72" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/></svg></a>
+          <a class="foot-social d-inline-flex align-items-center justify-content-center" href="https://twitter.com/Ivygrowth" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+          <a class="foot-social d-inline-flex align-items-center justify-content-center" href="https://www.instagram.com/21by72/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a class="foot-social d-inline-flex align-items-center justify-content-center" href="https://www.linkedin.com/company/ivy-growth-associates/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2 3.75-2 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg></a>
+          <a class="foot-social d-inline-flex align-items-center justify-content-center" href="https://wa.me/919737870125?text=Have+an+query+related+to+the+event%21" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.9 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-1.8-.9-.8.7a4 4 0 0 1-1.9-1.9l.7-.8-.9-1.8z" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <h3 class="foot-title">Find us</h3>
+        <ul class="foot-contact list-unstyled mb-0">
+          <li><span class="foot-ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><span>Avadh Utopia, Surat</span></li>
+          <li><span class="foot-ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><a href="mailto:pitch@ivygrowth.co.in">pitch@ivygrowth.co.in</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <h3 class="foot-title">Contact us</h3>
+        <ul class="foot-contact list-unstyled mb-0">
+          <li><span class="foot-ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><a href="tel:+918758812000">+91 87588 12000</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h3 class="foot-title">Quick Links</h3>
+        <ul class="foot-links list-unstyled mb-0">
+          <li><a href="tickets.html">Book Tickets</a></li>
+          <li><a href="stalls.html">Book Stall</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h3 class="foot-title">Policy Links</h3>
+        <ul class="foot-links list-unstyled mb-0">
+          <li><a href="https://www.21by72.com/terms-of-service/" target="_blank" rel="noopener">Terms &amp; Conditions</a></li>
+          <li><a href="https://www.21by72.com/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a></li>
+          <li><a href="https://www.21by72.com/refund-cancellation/" target="_blank" rel="noopener">Refund &amp; Cancellation</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-2">
+      <span>&copy; 2026 <a href="https://ivygrowth.co.in/" target="_blank" rel="noopener">IVY Growth Associates Private Limited</a></span>
+      <span class="foot-credits d-flex flex-wrap align-items-center gap-4"><span class="foot-credit">Crafted mindfully at <a href="https://11za.com/" target="_blank" rel="noopener" aria-label="11za"><img src="https://www.21by72.com/wp-content/uploads/2024/04/11za_logo.svg" alt="11za" height="22" loading="lazy"></a></span><span class="foot-credit">SEO by <a href="https://www.riofos.com/?utm_source=21BY72&amp;utm_medium=site&amp;utm_campaign=website" target="_blank" rel="noopener" aria-label="Riofos"><img src="https://www.21by72.com/wp-content/uploads/2025/03/riofos-png-1-300x116.png" alt="Riofos" height="22" loading="lazy"></a></span></span>
+    </div>
+  </div>
+  <div class="foot-mark" aria-hidden="true">21BY72</div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.1.13/lenis.min.js"></script>
+<script src="assets/js/marquee.js"></script>
+<script src="assets/js/animations.js"></script>
+</body>
+</html>
