@@ -7,7 +7,7 @@ Redesign https://www.21by72.com (WordPress, EventChamp theme) for Season 6 (10-1
 The new design is built first as a static Bootstrap prototype (this folder), then converted into the WordPress child theme.
 
 ## Static prototype (this folder: D:\xampp\htdocs\21by72-frontend)
-- `index.html` - main page, LIGHT theme (light hero + light sections, dark footer). `schedule.html` - full agenda.
+- `index.html` - main page, LIGHT theme (light hero + light sections, dark footer).
 - CSS: `assets/css/style.css` (all styles, table of contents at the top), `assets/css/theme-light.css` (loaded by index, about, exhibitors and schedule pages; scoped under `.theme-light`).
 - JS: `assets/js/` - marquee, countdown, hero-hex (canvas), sliders (Slick), animations (GSAP, ScrollTrigger, Lenis).
 - Libraries via CDN: Bootstrap 5.3.3, jQuery 3.7.1, Slick 1.8.1, GSAP 3.12.5, Lenis.

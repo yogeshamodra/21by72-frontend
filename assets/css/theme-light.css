@@ -111,23 +111,16 @@
 .theme-light .note a{color:#fff}
 
 /* ===== about page ===== */
-.theme-light .ab-hero{background:var(--dark-1)}
-.theme-light .ab-hero:before{background:rgba(var(--dark-1-rgb),.6)}
-.theme-light .ab-h1,.theme-light .ab-hero .eyebrow{color:#fff}
-.theme-light .ab-hero .t-soft{color:#dfe3f7}
-/* about page: the navbar sits on the dark hero until it is scrolled */
-.theme-light.ab-page .navbar:not(.s) .nav-link{color:#e6e9fb}
-.theme-light.ab-page .navbar:not(.s) .nav-link:hover{color:#fff}
-.theme-light.ab-page .navbar:not(.s) .navbar-toggler{border-color:rgba(255,255,255,.4)}
-.theme-light.ab-page .navbar:not(.s) .navbar-toggler-icon{filter:invert(1)}
+.theme-light .ab-hero{background:radial-gradient(ellipse at 50% 30%,var(--tint-hero) 0%,var(--tint-3) 50%,var(--bg) 100%)}
+.theme-light .ab-hero:before{background:linear-gradient(180deg,rgba(var(--tint-1-rgb),.9),rgba(var(--tint-1-rgb),.8) 50%,var(--bg))}
+.theme-light .ab-bg img{opacity:.55}
+.theme-light .ab-h1{color:var(--text)}
 .theme-light .ab-stats,.theme-light .ab-stat{border-color:rgba(20,23,58,.12)}
 .theme-light .ab-step{border-bottom-color:rgba(20,23,58,.12)}
 .theme-light .ab-panel{background:linear-gradient(135deg,rgba(var(--a-rgb),.08),rgba(var(--b-rgb),.14));border-color:rgba(20,23,58,.1);box-shadow:0 18px 44px rgba(20,23,58,.09)}
 .theme-light .ab-half-2{background:rgba(255,255,255,.6);border-color:rgba(20,23,58,.1)}
 .theme-light .about-cta{background:linear-gradient(135deg,rgba(var(--a-rgb),.12),rgba(var(--b-rgb),.18))}
 .theme-light .about-video{box-shadow:0 20px 50px rgba(20,23,58,.2)}
-.theme-light .ab-hero .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
-.theme-light .ab-hero .btn-ghost:hover{background:#fff;color:#111;border-color:#fff}
 
 /* ===== home-video.html (test): video hero instead of the hex-grid canvas ===== */
 .hv-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
@@ -171,3 +164,31 @@
 .theme-light .foot-links a:hover{color:#fff}
 .theme-light .foot-bottom{color:#aebfe8}
 .theme-light .foot-mark{background:linear-gradient(180deg,rgba(255,255,255,.3) 0%,rgba(255,255,255,.04) 85%);-webkit-background-clip:text;background-clip:text;color:transparent;animation:none;line-height:.85;padding-bottom:.06em}
+
+/* footer: the perspective grid and glow orbs were dark-on-dark since the navy palette; use light blue so they show */
+.theme-light .foot-grid{background-image:linear-gradient(rgba(120,160,255,.38) 1px,transparent 1px),linear-gradient(90deg,rgba(120,160,255,.38) 1px,transparent 1px)}
+.theme-light .foot .fo1{background:var(--a);opacity:.5}
+.theme-light .foot .fo2{background:#4F0EB2;opacity:.4}
+
+/* ===== footer layout v2: centred CTA, 3 link columns, contact list, policies in the bottom bar ===== */
+.theme-light .foot{padding-top:80px}
+.theme-light .foot-cta{padding:3rem 2rem;border-radius:32px;background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.2)}
+.theme-light .foot-cta .eyebrow{color:var(--aqua)}
+.theme-light .foot-main{padding:4rem 0 3rem}
+.theme-light .foot-title{color:#fff;position:relative;padding-bottom:.9rem}
+.theme-light .foot-title:after{content:"";position:absolute;left:0;bottom:0;width:28px;height:3px;border-radius:3px;background:var(--aqua)}
+.theme-light .foot-contact li{display:flex;align-items:center;gap:14px;margin-bottom:1rem;font-size:.95rem}
+.theme-light .foot-contact a{transition:color .3s}
+.theme-light .foot-contact a:hover{color:#fff}
+.theme-light .foot-ci{display:inline-flex;flex:none;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.1);color:var(--aqua)}
+.theme-light .foot-policies a{transition:color .3s}
+.theme-light .foot-policies a:hover{color:#fff}
+.theme-light .foot-mark{transform:none;margin-top:2.5rem;line-height:.9;padding-bottom:.05em;font-size:clamp(70px,17vw,270px);background:linear-gradient(180deg,rgba(255,255,255,.26) 0%,rgba(255,255,255,.02) 90%);-webkit-background-clip:text;background-clip:text}
+.theme-light .foot .eyebrow{--b:var(--aqua);--a:var(--aqua)}
+
+
+/* footer v3 (matches the live site: Find us / Contact us / Quick Links / Policy Links, no CTA block) */
+.theme-light .foot{padding-top:90px}
+.theme-light .foot-bottom a{color:#fff;transition:color .3s}
+.theme-light .foot-bottom a:hover{color:var(--aqua)}
+.theme-light .foot-contact a[href^="tel"]{white-space:nowrap}

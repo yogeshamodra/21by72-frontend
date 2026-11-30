@@ -6,7 +6,6 @@ Static HTML/CSS/JS prototype built on Bootstrap 5.3. Every section is plain mark
 
 ```
 index.html              home page (light theme); each section is wrapped in a comment banner naming its WP template part
-schedule.html           full agenda (Day 1 / Day 2 tabs, session cards grouped by time of day)
 about.html              about page (video hero, numbers, mission, organisers)
 exhibitors.html         exhibit page (stall packages, exhibitor logo grid with search)
 speakers.html           speakers page (season 1-5 tabs, featured speakers, search)
