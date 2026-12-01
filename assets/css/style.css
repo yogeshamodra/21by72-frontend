@@ -437,6 +437,15 @@ img{max-width:100%}
 .sp-card:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .45s}
 .sp-card:hover:after{transform:scaleX(1)}
 .sp-feat .sp-photo{aspect-ratio:4/5}
+/* round speaker layout (speakers page) */
+:is(#all-speakers,#speakers) .sp-card:not(.sp-logo){display:flex;flex-direction:column;align-items:center;text-align:center;padding:22px 14px 18px;overflow:visible;background:transparent;border:0}
+:is(#all-speakers,#speakers) .sp-card:not(.sp-logo):hover{transform:translateY(-6px);box-shadow:none;border:0}
+:is(#all-speakers,#speakers) .sp-card:not(.sp-logo):after{display:none}
+:is(#all-speakers,#speakers) .sp-card:not(.sp-logo) .sp-photo{width:100%;max-width:190px;aspect-ratio:1;border-radius:50%;border:3px solid rgba(var(--b-rgb),.35);box-shadow:0 0 0 6px rgba(var(--b-rgb),.08);transition:box-shadow .4s,border-color .4s}
+:is(#all-speakers,#speakers) .sp-card:not(.sp-logo):hover .sp-photo{border-color:rgba(var(--b-rgb),.8);box-shadow:0 0 0 6px rgba(var(--b-rgb),.15),0 18px 36px rgba(var(--b-rgb),.3)}
+:is(#all-speakers,#speakers) .sp-card:not(.sp-logo) .sp-ini{width:55%;font-size:2.2rem}
+:is(#all-speakers,#speakers) .sp-card.sp-feat:not(.sp-logo) .sp-photo{max-width:240px;aspect-ratio:1}
+:is(#all-speakers,#speakers) .sp-card:not(.sp-logo) .sp-info{padding:16px 6px 0}
 .sp-feat .sp-info{padding:20px 22px 24px}
 .sp-feat .sp-info h3{font-size:1.25rem}
 @media(max-width:991px){.sp-hero{padding:120px 0 50px}}
