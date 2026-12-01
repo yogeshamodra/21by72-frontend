@@ -28,7 +28,6 @@ assets/js/
   hero-hex.js           canvas hexagon background (#hex)
   speakers.js           live search on the speakers page
   gallery.js            season filter + lightbox on the gallery page
-  partners.js           live search on the partners page
   slider.js             scroll-snap slider (arrows, dots, autoplay)
   blogs.js              category chips, search and load more on the blog page
   contact.js            demo form validation on the contact page

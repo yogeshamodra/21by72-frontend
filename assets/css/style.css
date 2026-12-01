@@ -739,3 +739,13 @@ img{max-width:100%}
 .sp-social{position:absolute;top:12px;right:12px;z-index:2;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--b);box-shadow:0 6px 16px rgba(0,0,0,.25);transition:transform .3s,background .3s,color .3s}
 .sp-social:hover{transform:scale(1.1);background:var(--grad);color:#fff}
 
+
+/* hero background video (pitching page): cover-fit YouTube iframe behind the overlay */
+.ab-video{overflow:hidden}
+.ab-video iframe{position:absolute;top:50%;left:50%;width:max(100%,177.78vh);height:max(100%,56.25vw);transform:translate(-50%,-50%);border:0}
+
+/* pitching page: highlight card next to the programme text */
+.pt-aside{padding:36px}
+.pt-aside .ticks li{padding:14px 0 14px 30px;border-bottom:1px solid rgba(var(--b-rgb),.1);font-size:1.02rem}
+.pt-aside .ticks li:last-child{border-bottom:0}
+.pt-aside .ticks li:before{top:14px;color:var(--b)}
