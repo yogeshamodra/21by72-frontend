@@ -34,7 +34,7 @@
   --dark-2:#0D0F66;--dark-3:#171A8C;--dark-glow:#1F2BD8;
   --tint-1:#F2F7FF;--tint-1-rgb:242,247,255;--tint-2:#E3EDFF;--tint-3:#E8F0FF;--tint-4:#EEF4FF;--tint-hero:#D6E4FF;--tint-cap:#C6D9FF; /* light page tints */
   --aqua:#B8F3F5;--iri:linear-gradient(135deg,#1F2BD8,#4F0EB2 55%,#D585F6);--bg:var(--dark-1);--bg2:var(--dark-2);--card:var(--dark-3);--text:#f3f5ff;--mute:#9aa3c7;--grad:linear-gradient(135deg,var(--a),var(--b));--line:1px solid rgba(255,255,255,.1)}
-body{font-family:Sora,system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
+body{font-family:Sora,system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;overflow-x:clip}
 a{color:inherit;text-decoration:none}
 img{max-width:100%}
 .sec{padding:90px 0;position:relative}
@@ -438,14 +438,14 @@ img{max-width:100%}
 .sp-card:hover:after{transform:scaleX(1)}
 .sp-feat .sp-photo{aspect-ratio:4/5}
 /* round speaker layout (speakers page) */
-:is(#all-speakers,#speakers) .sp-card:not(.sp-logo){display:flex;flex-direction:column;align-items:center;text-align:center;padding:22px 14px 18px;overflow:visible;background:transparent;border:0}
-:is(#all-speakers,#speakers) .sp-card:not(.sp-logo):hover{transform:translateY(-6px);box-shadow:none;border:0}
-:is(#all-speakers,#speakers) .sp-card:not(.sp-logo):after{display:none}
-:is(#all-speakers,#speakers) .sp-card:not(.sp-logo) .sp-photo{width:100%;max-width:190px;aspect-ratio:1;border-radius:50%;border:3px solid rgba(var(--b-rgb),.35);box-shadow:0 0 0 6px rgba(var(--b-rgb),.08);transition:box-shadow .4s,border-color .4s}
-:is(#all-speakers,#speakers) .sp-card:not(.sp-logo):hover .sp-photo{border-color:rgba(var(--b-rgb),.8);box-shadow:0 0 0 6px rgba(var(--b-rgb),.15),0 18px 36px rgba(var(--b-rgb),.3)}
-:is(#all-speakers,#speakers) .sp-card:not(.sp-logo) .sp-ini{width:55%;font-size:2.2rem}
-:is(#all-speakers,#speakers) .sp-card.sp-feat:not(.sp-logo) .sp-photo{max-width:240px;aspect-ratio:1}
-:is(#all-speakers,#speakers) .sp-card:not(.sp-logo) .sp-info{padding:16px 6px 0}
+:is(#all-speakers,#speakers,#creators) .sp-card:not(.sp-logo){display:flex;flex-direction:column;align-items:center;text-align:center;padding:22px 14px 18px;overflow:visible;background:transparent;border:0}
+:is(#all-speakers,#speakers,#creators) .sp-card:not(.sp-logo):hover{transform:translateY(-6px);box-shadow:none;border:0}
+:is(#all-speakers,#speakers,#creators) .sp-card:not(.sp-logo):after{display:none}
+:is(#all-speakers,#speakers,#creators) .sp-card:not(.sp-logo) .sp-photo{width:100%;max-width:190px;aspect-ratio:1;border-radius:50%;border:3px solid rgba(var(--b-rgb),.35);box-shadow:0 0 0 6px rgba(var(--b-rgb),.08);transition:box-shadow .4s,border-color .4s}
+:is(#all-speakers,#speakers,#creators) .sp-card:not(.sp-logo):hover .sp-photo{border-color:rgba(var(--b-rgb),.8);box-shadow:0 0 0 6px rgba(var(--b-rgb),.15),0 18px 36px rgba(var(--b-rgb),.3)}
+:is(#all-speakers,#speakers,#creators) .sp-card:not(.sp-logo) .sp-ini{width:55%;font-size:2.2rem}
+:is(#all-speakers,#speakers,#creators) .sp-card.sp-feat:not(.sp-logo) .sp-photo{max-width:240px;aspect-ratio:1}
+:is(#all-speakers,#speakers,#creators) .sp-card:not(.sp-logo) .sp-info{padding:16px 6px 0}
 .sp-feat .sp-info{padding:20px 22px 24px}
 .sp-feat .sp-info h3{font-size:1.25rem}
 @media(max-width:991px){.sp-hero{padding:120px 0 50px}}
@@ -758,3 +758,31 @@ img{max-width:100%}
 .pt-aside .ticks li{padding:14px 0 14px 30px;border-bottom:1px solid rgba(var(--b-rgb),.1);font-size:1.02rem}
 .pt-aside .ticks li:last-child{border-bottom:0}
 .pt-aside .ticks li:before{top:14px;color:var(--b)}
+/* LinkedIn icon below name (round layout) */
+:is(#all-speakers,#speakers,#creators) .sp-card .sp-info .sp-social{position:static;display:inline-flex;margin-top:12px;width:34px;height:34px;background:rgba(var(--b-rgb),.1);box-shadow:none}
+:is(#all-speakers,#speakers,#creators) .sp-card .sp-info .sp-social:hover{background:var(--grad);color:#fff}
+/* terms of service page */
+.tos-key .box b{display:block;font-size:1.1rem;margin-bottom:6px}
+.tos-toc{display:flex;flex-direction:column;gap:4px;padding:20px;border:var(--line);border-radius:20px;background:var(--card)}
+.tos-toc-h{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 8px}
+.tos-toc a{display:flex;align-items:center;gap:12px;padding:9px 10px;border-radius:12px;color:inherit;text-decoration:none;font-weight:600;font-size:.95rem;transition:background .3s,transform .3s}
+.tos-toc a span{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:rgba(var(--b-rgb),.12);font-size:.78rem}
+.tos-toc a:hover{background:rgba(var(--b-rgb),.1);transform:translateX(4px)}
+.tos-sec{scroll-margin-top:110px;padding:28px 30px;margin-bottom:20px;border:var(--line);border-radius:22px;background:var(--card)}
+.tos-sec h2{display:flex;align-items:center;gap:14px;font-size:1.4rem;font-weight:700;margin:0 0 18px}
+.tos-sec h2 span{display:inline-flex;align-items:center;justify-content:center;flex:none;width:38px;height:38px;border-radius:50%;background:var(--grad);color:#fff;font-size:1rem}
+.tos-sec p{margin:0 0 12px;line-height:1.7;color:var(--mute)}
+.tos-sec p:last-child{margin-bottom:0}
+.tos-sec p b{color:inherit;margin-right:6px}
+.tos-help{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding:26px 30px;border-radius:22px}
+.tos-alt{border:var(--line)}
+@media(max-width:575px){.tos-sec,.tos-help{padding:20px}.tos-sec h2{font-size:1.15rem}}
+.tos-card{padding:12px 34px;margin-bottom:20px;border:var(--line);border-radius:24px;background:var(--card)}
+.tos-card .tos-sec{margin:0;padding:30px 0;border:0;border-radius:0;background:none;border-bottom:1px solid rgba(var(--b-rgb),.12)}
+.tos-card .tos-sec:last-child{border-bottom:0}
+@media(max-width:575px){.tos-card{padding:6px 20px}.tos-card .tos-sec{padding:22px 0}}
+/* contents sidebar: sticky on top while scrolling */
+.tos-aside{position:sticky;top:100px;align-self:flex-start;z-index:5}
+@media(max-width:991.98px){.tos-aside{display:none}}
+/* legal pages: let the sidebar stick (theme sets .sec{overflow:hidden}) */
+.theme-light .sec#terms,.theme-light .sec#privacy,.theme-light .sec#refund{overflow:visible}
